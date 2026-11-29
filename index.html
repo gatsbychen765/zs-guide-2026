@@ -423,7 +423,7 @@ hr{border:0}
   border:1px solid var(--line);border-radius:12px;overflow:hidden
 }
 /* H5 版的地图链接卡 */
-.tmap-links{display:grid;grid-template-columns:1fr;gap:9px;margin-top:16px}
+tmap-links{display:grid;grid-template-columns:1fr;gap:9px;margin-top:16px}
 .tmap-link{
   display:flex;flex-direction:column;gap:2px;
   border:1px solid var(--line);border-radius:10px;padding:12px 15px;
@@ -588,7 +588,7 @@ dialog::backdrop{background:rgba(21,32,25,.72);backdrop-filter:blur(4px)}
 .notice-file h3{font-size:14px;line-height:1.8;overflow-wrap:anywhere}
 .notice-file p{font-size:11px;color:var(--muted);margin-top:6px}
 .notice-uses{font-size:13px;margin-bottom:16px;color:#626b64}
-.map-preview{padding:0;border:0;background:#07777a;border-radius:11px;overflow:hidden;display:block;position:relative;width:100%}
+map-preview{padding:0;border:0;background:#07777a;border-radius:11px;overflow:hidden;display:block;position:relative;width:100%}
 .map-preview img{display:block;width:100%}
 .image-caption{display:block;position:absolute;left:0;bottom:0;width:100%;padding:9px;text-align:center;font-size:11px;background:rgba(0,0,0,.6);color:#fff}
 .weather-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
@@ -894,33 +894,7 @@ dialog::backdrop{background:rgba(21,32,25,.72);backdrop-filter:blur(4px)}
 .copy-btn.copied{background:#e8f5e9;border-color:#a5d6a7;color:var(--green)}
 .copy-btn svg{flex-shrink:0}
 
-/* 手绘地图标注层 */
-.sketch-map-wrap{position:relative;margin-top:16px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
-.sketch-map-wrap .campus-map{border-radius:0;border:0}
-.map-pin{
-  position:absolute;display:flex;align-items:center;gap:4px;
-  transform:translate(-50%,-100%);cursor:pointer;
-  filter:drop-shadow(0 1px 3px rgba(0,0,0,.3));
-}
-.map-pin-dot{
-  width:28px;height:36px;position:relative;
-}
-.map-pin-label{
-  background:rgba(255,255,255,.95);
-  border-radius:6px;padding:3px 8px;
-  font-size:10px;font-weight:600;
-  color:var(--brand);white-space:nowrap;
-  box-shadow:0 1px 4px rgba(0,0,0,.12);
-  position:absolute;bottom:calc(100% + 4px);left:50%;
-  transform:translateX(-50%);
-  pointer-events:none;
-}
-.map-pin-label::after{
-  content:"";position:absolute;top:100%;left:50%;
-  transform:translateX(-50%);
-  border:4px solid transparent;
-  border-top-color:rgba(255,255,255,.95);
-}
+
 
 </style>
 </head>
@@ -943,24 +917,7 @@ dialog::backdrop{background:rgba(21,32,25,.72);backdrop-filter:blur(4px)}
 
 <section class="section" id="meals"><div class="section-heading"><span class="section-number">03</span><div><div class="en">DINING ARRANGEMENTS</div><h2>好好吃饭，安心上课</h2></div></div><div class="meal-grid"><div class="meal-day"><div class="day">11月30日 · 报到日</div><strong>餐食自行安排</strong><p>抵达时间不一<br>不统一安排餐食</p></div><div class="meal-day"><div class="day">12月1—3日 · 上课日</div><strong>早餐 / 午餐 / 晚餐</strong><p>早餐7:00—10:00 酒店一楼<br>午餐11:00—12:30 成事园桌餐<br>晚餐17:00—18:30 河西食堂二楼</p></div><div class="meal-day"><div class="day">12月4日 · 返程日</div><strong>早餐统一安排</strong><p>酒店一楼凭餐券<br>午餐、晚餐返程自理</p></div></div><div class="soft-box green"><p><strong>凭餐券用餐。</strong>早餐在酒店一楼，午餐在酒店一楼成事园桌餐，晚餐在华东师范大学河西食堂二楼。<strong>晚餐餐券已随学员资料袋统一发放</strong>，无需自行打印，到时凭券就餐即可。</p></div><p class="note">具体开餐时间以现场通知为准；报到日与返程日未统一安排的餐食请自理。</p></section>
 
-<section class="section" id="campus"><div class="section-heading"><span class="section-number">04</span><div><div class="en">FIND YOUR WAY</div><h2>校园里的几个坐标</h2></div><span class="tag">普陀校区</span></div><div class="map-layout"><div><div class="campus-card"><div><div class="big">ECNU</div><div class="sub">华东师范大学 · 普陀校区</div></div><div class="chips"><span class="chip">中山北路3663号</span><span class="chip">教师发展学院302</span><span class="chip">河西食堂二楼</span></div></div></div><div class="map-places"><div class="place"><div class="label">STAY / 住宿</div><h3>维也纳国际酒店</h3><p>上海金沙江路长风公园店<br>普陀区怒江路257号 · 021-62578888</p><button class="copy-btn" data-copy="维也纳国际酒店（上海金沙江路长风公园店），上海市普陀区怒江路257号" aria-label="复制酒店地址"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> 复制</button></div><div class="place"><div class="label">LEARN / 上课</div><h3>教师发展学院302教室</h3><p>华东师范大学普陀校区<br>入校凭身份证或扫码登记</p><button class="copy-btn" data-copy="华东师范大学普陀校区，中山北路3663号，教师发展学院302教室" aria-label="复制上课地点"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> 复制</button></div><div class="place"><div class="label">DINE / 就餐</div><h3>成事园 · 河西食堂二楼</h3><p>午餐：酒店一楼成事园桌餐<br>晚餐：河西食堂二楼凭餐券</p><button class="copy-btn" data-copy="华东师范大学河西食堂二楼，中山北路3663号" aria-label="复制食堂地址"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> 复制</button></div><details class="about-fold"><summary>了解华东师范大学与教师发展学院</summary><p>华东师范大学是由国家举办、教育部主管，教育部与上海市人民政府重点共建的综合性研究型大学。学校成立于1951年10月16日，是以大夏大学（1924年）、光华大学（1925年）为基础创办的。1978年学校再次被确认为全国重点大学，1986年被国务院批准成为设立研究生院的33所高等院校之一，1996年列入“211工程”，2006年进入国家“985工程”高校行列，2017年进入国家“世界一流大学”建设高校A类行列。</p><p>华东师范大学教师发展学院（开放教育学院）是一所以在线教育和培训专业化为研究专长和实践特色的实体型学院，确立了“有科研引领、有技术支撑、有质量保障、有社会影响、有文化自信”的发展愿景。学院承担教师培训、成人学历教育、国际合作教育、社会培训等业务，运行“国家级教师培训管理者发展研究中心”等多个国家级平台，推出国内首个微认证项目和多项特色教师培训项目。</p></details></div></div><div class="tmap-wrap" id="campus-tmap"><iframe src="https://map.qq.com/?from=share&type=normal&center=121.4036,31.2287&zoom=15&marker=121.398461,31.231056,维也纳国际酒店|121.408649,31.226253,华东师范大学普陀校区|121.403259,31.230421,河西食堂" width="100%" height="100%" frameborder="0" scrolling="no" allowfullscreen></iframe></div><div class="map-caption tmap-caption">腾讯地图 · 标注点：维也纳国际酒店（紫）· 华东师范大学（红）· 河西食堂（橙）</div><div class="sketch-map-wrap">
-<img class="campus-map" src="campus-map.png" alt="华东师范大学普陀校区手绘地图">
-<!-- 标注：维也纳国际酒店（右上区域，怒江路/金沙江路附近） -->
-<div class="map-pin" style="left:30%;top:12%" title="维也纳国际酒店">
-  <svg width="28" height="36" viewBox="0 0 30 38"><path d="M15 0C6.7 0 0 6.7 0 15c0 10 15 23 15 23s15-13 15-23C30 6.7 23.3 0 15 0z" fill="#792f3d"/><circle cx="15" cy="15" r="5.5" fill="#fff"/></svg>
-  <span class="map-pin-label">维也纳国际酒店</span>
-</div>
-<!-- 标注：教师发展学院（图下方中部，网院楼位置） -->
-<div class="map-pin" style="left:52%;top:62%" title="教师发展学院302">
-  <svg width="28" height="36" viewBox="0 0 30 38"><path d="M15 0C6.7 0 0 6.7 0 15c0 10 15 23 15 23s15-13 15-23C30 6.7 23.3 0 15 0z" fill="#b3261e"/><circle cx="15" cy="15" r="5.5" fill="#fff"/></svg>
-  <span class="map-pin-label">教师发展学院302</span>
-</div>
-<!-- 标注：河西食堂（图左上角） -->
-<div class="map-pin" style="left:22%;top:18%" title="河西食堂二楼">
-  <svg width="28" height="36" viewBox="0 0 30 38"><path d="M15 0C6.7 0 0 6.7 0 15c0 10 15 23 15 23s15-13 15-23C30 6.7 23.3 0 15 0z" fill="#d97706"/><circle cx="15" cy="15" r="5.5" fill="#fff"/></svg>
-  <span class="map-pin-label">河西食堂</span>
-</div>
-</div><div class="map-caption">普陀校区手绘地图 · 教师发展学院在图下方“开放教育学院/教师发展学院【网院楼】”，河西食堂在图左上角</div></section>
+<section class="section" id="campus"><div class="section-heading"><span class="section-number">04</span><div><div class="en">FIND YOUR WAY</div><h2>校园里的几个坐标</h2></div><span class="tag">普陀校区</span></div><div class="map-layout"><div><div class="campus-card"><div><div class="big">ECNU</div><div class="sub">华东师范大学 · 普陀校区</div></div><div class="chips"><span class="chip">中山北路3663号</span><span class="chip">教师发展学院302</span><span class="chip">河西食堂二楼</span></div></div></div><div class=”map-places”><div class=”place”><div class=”label”>STAY / 住宿</div><h3>维也纳国际酒店</h3><p>上海金沙江路长风公园店<br>普陀区怒江路257号 · 021-62578888</p><button class=”copy-btn” data-copy=”维也纳国际酒店（上海金沙江路长风公园店），上海市普陀区怒江路257号” aria-label=”复制酒店地址”><svg viewBox=”0 0 24 24” fill=”none” stroke=”currentColor” stroke-width=”2” width=”14” height=”14”><rect x=”9” y=”9” width=”13” height=”13” rx=”2”/><path d=”M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1”/></svg> 复制</button></div><div class=”place”><div class=”label”>LEARN / 上课</div><h3>教师发展学院302教室</h3><p>华东师范大学普陀校区<br>入校凭身份证或扫码登记</p><button class=”copy-btn” data-copy=”华东师范大学普陀校区，中山北路3663号，教师发展学院302教室” aria-label=”复制上课地点”><svg viewBox=”0 0 24 24” fill=”none” stroke=”currentColor” stroke-width=”2” width=”14” height=”14”><rect x=”9” y=”9” width=”13” height=”13” rx=”2”/><path d=”M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1”/></svg> 复制</button></div><div class=”place”><div class=”label”>DINE / 就餐</div><h3>成事园 · 河西食堂二楼</h3><p>午餐：酒店一楼成事园桌餐<br>晚餐：河西食堂二楼凭餐券</p><button class=”copy-btn” data-copy=”华东师范大学河西食堂二楼，中山北路3663号” aria-label=”复制食堂地址”><svg viewBox=”0 0 24 24” fill=”none” stroke=”currentColor” stroke-width=”2” width=”14” height=”14”><rect x=”9” y=”9” width=”13” height=”13” rx=”2”/><path d=”M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1”/></svg> 复制</button></div><details class=”about-fold”><summary>了解华东师范大学与教师发展学院</summary><p>华东师范大学是由国家举办、教育部主管，教育部与上海市人民政府重点共建的综合性研究型大学。学校成立于1951年10月16日，是以大夏大学（1924年）、光华大学（1925年）为基础创办的。1978年学校再次被确认为全国重点大学，1986年被国务院批准成为设立研究生院的33所高等院校之一，1996年列入”211工程”，2006年进入国家”985工程”高校行列，2017年进入国家”世界一流大学”建设高校A类行列。</p><p>华东师范大学教师发展学院（开放教育学院）是一所以在线教育和培训专业化为研究专长和实践特色的实体型学院，确立了”有科研引领、有技术支撑、有质量保障、有社会影响、有文化自信”的发展愿景。学院承担教师培训、成人学历教育、国际合作教育、社会培训等业务，运行”国家级教师培训管理者发展研究中心”等多个国家级平台，推出国内首个微认证项目和多项特色教师培训项目。</p></details></div></div></section>
 
 <section class="section" id="faculty"><div class="section-heading"><span class="section-number">05</span><div><div class="en">MEET THE FACULTY</div><h2>与专家和实践者一起研修</h2></div></div><div class="faculty-grid"><article class="faculty"><div class="faculty-head"><div class="avatar" aria-hidden="true">张</div><div><h3>张万朋</h3><div class="org">华东师范大学教育学部教育管理学系教授、博士生导师</div></div></div><p>教育学博士后。教育部哲学社会科学重大课题攻关项目首席专家、全国教育规划重点课题首席专家，兼任中国教育经济学会常务理事、中国教育管理学会理事、上海市领导科学学会副秘书长。主要研究领域为教育财政、教育政策、教育治理及学校管理，主持多项国家级、省部级课题，在核心期刊发表论文八十余篇。</p></article><article class="faculty"><div class="faculty-head"><div class="avatar" aria-hidden="true">樊</div><div><h3>樊士博</h3><div class="org">华东师范大学马克思主义学院副研究员、纪检监察研究院副院长</div></div></div><p>法学博士。主要从事中共党史与执政党建设研究，聚焦中国共产党的话语叙事与政治认同、党的建设的内在结构与概念创新。近年来在核心期刊发表论文30余篇，主持国家社科基金青年项目及多项省部级课题，主编《党员教育基础教程》等理论读物。</p></article><article class="faculty"><div class="faculty-head"><div class="avatar" aria-hidden="true">张</div><div><h3>张俊华</h3><div class="org">华东师范大学马克思主义学院副教授、研究生导师</div></div></div><p>英国伯明翰大学教育学哲学博士。教育部高校思想政治工作队伍培训研修中心（华东师范大学）副主任，上海市大中小思政课一体化建设教师实训基地负责人，上海市党建研究会特邀研究员。主要研究领域为教育领导与管理、教育研究方法、思想政治教育方法及干部培训。</p></article><article class="faculty"><div class="faculty-head"><div class="avatar" aria-hidden="true">刘</div><div><h3>刘海军</h3><div class="org">华东师范大学马克思主义学院副教授、晨晖学者</div></div></div><p>法学博士。2019年起任教于华东师范大学马克思主义学院，主要从事中国化马克思主义基本理论与实践问题研究、马克思主义分配理论研究。主持上海市哲学社会科学规划青年课题和上海市“晨光计划”项目，论文曾获上海市哲学社会科学优秀成果奖。</p></article><article class="faculty"><div class="faculty-head"><div class="avatar" aria-hidden="true">建</div><div><h3>建平中学</h3><div class="org">参访学校 · 上海市实验性示范性高中</div></div></div><p>始建于1944年，1978年成为首批上海市重点中学，2004年跻身首批上海市实验性示范性高中，是上海市建平教育集团牵头学校。学校坚守“为学生的终身幸福奠基”的教育理想，秉持“人的社会化与个性化和谐发展”办学理念和“合格+特长、规范+选择”办学模式，长期探索分层走班、学分制管理和系列化自主德育，“人人有社团、人人有课题、人人参与社会实践和职业生涯体验”成为鲜明特色，“职业生涯体验”项目获上海市基础教育教学成果特等奖、全国基础教育成果二等奖，“国庆通宵”“南京行”“感动建平”等活动形成品牌。学校党总支积极推进党组织领导的校长负责制，开展党员“四做”活动和“建平青语·书记有约”青年教师对话平台，并与浦东新区特殊教育学校结对帮扶，以高质量党建引领学校高质量发展。</p></article><article class="faculty"><div class="faculty-head"><div class="avatar" aria-hidden="true">商</div><div><h3>商贸旅游学校</h3><div class="org">参访学校 · 中等职业学校</div></div></div><p>黄浦区属公办中等职业学校，首批国家级重点职业学校、上海市优质中职学校，设浦东、浦西两个校区，全日制在校学生近2000人。学校以“向往美好、追求美好”为办学理念，践行“美好教育”，坚持“崇德强技”，以“开放之力、创新之核、精致之美”建设“学生喜欢的现代化、精致化匠心学校”，致力于培养“有能力的好人”。学校设有商贸旅游、数字文创两大专业群，作为同济大学职业技术教育学院实验基地，形成中本贯通、中高职贯通与中职相衔接的人才培养通道；深化产教融合，与老凤祥等企业共建跨专业综合实践课程，建有百余个校外实训基地，并承担世界技能大赛、进博会等技术支持。学校党总支打造“合心党建”品牌，依托南京路今昔博物馆、老闸捕房爱国主义教育基地等“红色之路”资源开展“移动课堂”和课程思政，将党建融入立德树人、师德建设与教育教学全过程，先后获全国中小学中华优秀文化传承学校、全国餐饮职业教育示范校、上海市文明校园等荣誉。</p></article></div></section>
 
