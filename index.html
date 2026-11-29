@@ -2,1401 +2,985 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#542330">
-<meta name="format-detection" content="telephone=no">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-
-<!-- 微信分享优化 -->
-<meta property="og:title" content="2026年中山市中小学校党组织领导的校长负责制高级研修班 · 参训指南">
-<meta property="og:description" content="报到、课表、用餐、校园、师资、名单与联系老师">
-<meta property="og:image" content="https://mmbiz.qpic.cn/mmbiz_jpg/placeholder/640x360/0">
 <meta name="description" content="2026年中山市中小学校党组织领导的校长负责制高级研修班参训指南：报到、课表、用餐、校园、师资、名单与联系老师。">
-
 <title>参训指南 · 2026年中山市党组织领导的校长负责制高级研修班</title>
 <style>
 /* ============================================================
-   2026 中山党组织书记班 · 参训指南 H5版（微信专用）
-   Mobile-first · 最大宽度 750px · 微信浏览器优化
+   2026 中山党组织书记班 · 参训指南
+   样式表 v2 —— 保留原品牌调性，统一字阶、间距与信息层级
    ============================================================ */
 
-/* ---------- 设计变量 ---------- */
+/* ---------- 1. 设计变量 ---------- */
 :root{
-  --paper:#f5f2ea;--white:#fff;--ink:#242926;--ink-soft:#454c47;
-  --muted:#767c75;--faint:#9ba19a;
-  --brand:#7a2f3c;--brand-dark:#4d1f28;--brand-mid:#96505c;--tint:#f8edef;
-  --gold:#b08d52;--gold-soft:#efe7d7;
-  --line:#e5e0d4;--line-soft:#efebe1;
-  --green:#3f6555;--green-bg:#eff4f0;
-  --radius:14px;
-  --shadow-sm:0 1px 3px rgba(45,32,28,.06);
-  --font-sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
-  --font-serif:"Songti SC","Noto Serif CJK SC","STSong",SimSun,Georgia,serif;
-  --font-num:Georgia,"SF Mono","Menlo","PingFang SC",monospace;
+  --paper:#f5f2ea;
+  --white:#fff;
+  --ink:#242926;
+  --ink-soft:#454c47;
+  --muted:#767c75;
+  --faint:#9ba19a;
+  --brand:#7a2f3c;
+  --brand-dark:#4d1f28;
+  --brand-mid:#96505c;
+  --tint:#f8edef;
+  --gold:#b08d52;
+  --gold-soft:#efe7d7;
+  --line:#e5e0d4;
+  --line-soft:#efebe1;
+  --green:#3f6555;
+  --radius:18px;
+  --shadow-sm:0 1px 2px rgba(45,32,28,.045);
+  --shadow-md:0 16px 40px -26px rgba(77,31,40,.45);
+  --font-sans:system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --font-serif:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong",SimSun,serif;
+  --font-num:Georgia,"Times New Roman",serif;
 }
 
-/* ---------- 基础重置 ---------- */
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{
-  font-size:16px;
-  -webkit-text-size-adjust:100%;
-  -webkit-tap-highlight-color:transparent;
-  scroll-behavior:smooth;
-  scroll-padding-top:60px;
-}
+/* ---------- 2. 基础 ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}
 body{
-  font-family:var(--font-sans);
-  font-size:15px;
-  line-height:1.75;
-  color:var(--ink);
-  background:var(--paper);
-  -webkit-font-smoothing:antialiased;
-  -moz-osx-font-smoothing:grayscale;
-  overscroll-behavior-y:none;
-  padding-bottom:env(safe-area-inset-bottom,20px);
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--font-sans);font-size:15px;line-height:1.85;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
 }
-img{max-width:100%;height:auto;display:block}
-a{color:var(--brand);text-decoration:none;-webkit-tap-highlight-color:transparent}
-button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;-webkit-tap-highlight-color:transparent}
-hr{border:0}
+h1,h2,h3,p,figure{margin:0}
+h2{font-size:23px;line-height:1.55;letter-spacing:-.2px;font-weight:700}
+h3{font-size:17px;line-height:1.65;font-weight:700}
+p+p{margin-top:10px}
+small{font-size:12px}
+img{max-width:100%;height:auto}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer}
+button,input,a{-webkit-tap-highlight-color:transparent}
+button,a{touch-action:manipulation}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{
+  outline:3px solid var(--gold);outline-offset:3px;border-radius:4px
+}
 ::selection{background:#ecd3d8}
+hr{border:0}
 
-/* ---------- 顶部品牌条 ---------- */
-.topbar{
-  position:sticky;top:0;z-index:100;
-  height:52px;
-  display:flex;align-items:center;justify-content:center;
-  background:rgba(77,31,40,.96);
-  backdrop-filter:blur(10px);
-  -webkit-backdrop-filter:blur(10px);
-  padding:0 16px;
-  padding-top:env(safe-area-inset-top,0);
+/* ---------- 3. 页面骨架 ---------- */
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px}
+
+/* 页眉 */
+.masthead{
+  height:74px;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  border-bottom:1px solid var(--line-soft)
 }
-.topbar-inner{
-  display:flex;align-items:center;gap:10px;
-  width:100%;max-width:750px;
+.identity{display:flex;gap:12px;align-items:center}
+.seal{
+  width:36px;height:36px;flex:0 0 auto;display:grid;place-items:center;
+  border:1px solid var(--brand);border-radius:50%;
+  color:var(--brand);font-size:12px;font-weight:800;letter-spacing:1px
 }
-.topbar-seal{
-  width:32px;height:32px;flex-shrink:0;
-  border:1.5px solid rgba(255,255,255,.5);
-  border-radius:50%;
-  display:grid;place-items:center;
-  font-size:11px;font-weight:800;color:rgba(255,255,255,.9);
-  letter-spacing:1px;
+.identity b{display:block;font-size:13px;letter-spacing:1.6px;line-height:1.5}
+.identity small{display:block;font-size:9px;letter-spacing:1.8px;color:var(--muted);line-height:1.5}
+.masthead-right{font-size:11px;letter-spacing:2px;color:var(--muted)}
+
+/* 主视觉 */
+.hero{background:var(--brand-dark);color:#fff;position:relative;overflow:hidden}
+.hero::before,.hero::after{
+  content:"";position:absolute;pointer-events:none;border-radius:50%;
+  border:1px solid rgba(255,255,255,.075)
 }
-.topbar-text b{display:block;font-size:12px;color:#fff;letter-spacing:.8px;line-height:1.4}
-.topbar-text small{display:block;font-size:9px;color:rgba(255,255,255,.45);letter-spacing:1.5px;line-height:1.4}
-.topbar-menu{
-  margin-left:auto;width:36px;height:36px;
-  display:grid;place-items:center;
-  border-radius:8px;
-  color:#fff;font-size:20px;
+.hero::before{width:560px;height:560px;right:-120px;top:-170px}
+.hero::after{width:410px;height:410px;right:-45px;top:-95px;border-color:rgba(255,255,255,.055)}
+.hero-inner{
+  position:relative;z-index:1;
+  padding-top:52px;padding-bottom:52px;
+  display:grid;grid-template-columns:minmax(0,1fr) 268px;gap:40px;align-items:center
+}
+.eyebrow{font-size:10px;letter-spacing:3px;color:#d8c099;margin-bottom:16px}
+.hero h1{
+  font-family:var(--font-serif);font-weight:600;
+  font-size:clamp(30px,4vw,50px);line-height:1.42;letter-spacing:1.5px;
+  text-wrap:balance
+}
+.hero h1 span{
+  display:block;margin-top:16px;
+  font-family:var(--font-sans);font-size:16px;font-weight:400;
+  letter-spacing:3.5px;color:#e5d8dc
+}
+.edition{
+  display:inline-flex;align-items:center;gap:9px;margin-top:26px;
+  border:1px solid rgba(255,255,255,.22);border-radius:99px;padding:5px 13px;
+  font-size:11px;letter-spacing:1px;color:#f0e6e8
+}
+.edition i{width:5px;height:5px;border-radius:50%;background:var(--gold)}
+
+/* 紧凑日期行（替代大号日期块） */
+.hero-date-compact{
+  display:block;margin-top:18px;
+  font-size:11px;letter-spacing:2px;
+  color:rgba(207,193,197,.7);line-height:1.8;
 }
 
-/* ---------- 主视觉区 ---------- */
-.hero{
-  position:relative;
-  background:linear-gradient(160deg,var(--brand-dark) 0%,var(--brand) 100%);
-  color:#fff;
-  overflow:hidden;
-  padding:40px 20px 32px;
+/* 日期块 */
+.date-art{border-left:1px solid rgba(255,255,255,.16);padding-left:34px}
+.date-art .month{font-size:10px;letter-spacing:3px;color:#d8c099}
+.date-art .days{
+  font-family:var(--font-num);font-size:40px;line-height:1.5;
+  letter-spacing:-1px;white-space:nowrap;margin-top:2px
 }
-.hero::before{
-  content:"";position:absolute;
-  width:300px;height:300px;right:-80px;top:-80px;
-  border-radius:50%;
-  border:1px solid rgba(255,255,255,.08);
-  pointer-events:none;
+.date-art .days em{font-style:normal;color:#c9a877;margin:0 6px;font-size:26px;vertical-align:2px}
+.date-art p{font-size:11px;letter-spacing:1.5px;color:#cfc1c5;margin-top:6px;line-height:1.9}
+
+/* 主办信息条 */
+.organizers{
+  display:flex;flex-wrap:wrap;gap:10px 34px;
+  padding-top:18px;padding-bottom:18px;
+  border-bottom:1px solid var(--line);font-size:12.5px;color:var(--ink-soft)
 }
-.hero::after{
-  content:"";position:absolute;
-  width:200px;height:200px;right:-30px;top:-20px;
-  border-radius:50%;
-  border:1px solid rgba(255,255,255,.05);
-  pointer-events:none;
+.organizers>div{display:flex;align-items:baseline;gap:9px}
+.organizers span{
+  font-size:10px;letter-spacing:2px;color:var(--gold);
+  border:1px solid var(--gold-soft);border-radius:4px;padding:1px 6px
 }
-.hero-inner{position:relative;z-index:1;max-width:750px;margin:0 auto}
-.eyebrow{
-  font-size:10px;letter-spacing:3px;
-  color:#d8c099;margin-bottom:14px;
-  font-weight:500;
+
+/* 主体两栏 */
+.layout{
+  display:grid;grid-template-columns:186px minmax(0,1fr);
+  gap:40px;padding-top:34px;padding-bottom:56px
 }
-.hero-title{
-  font-family:var(--font-serif);
-  font-size:28px;line-height:1.45;
-  letter-spacing:1px;
-  font-weight:600;
+
+/* ---------- 4. 目录 ---------- */
+.sidebar{align-self:start;position:sticky;top:26px}
+.nav-label{font-size:9.5px;letter-spacing:2.6px;color:var(--faint);margin:4px 12px 14px}
+.nav-links{display:flex;flex-direction:column;gap:2px}
+.nav-links a{
+  position:relative;display:flex;align-items:center;gap:12px;
+  padding:9px 12px;border-radius:8px;font-size:13px;color:#5d655e;
+  transition:background .16s,color .16s
 }
-.hero-title-en{
-  display:block;margin-top:14px;
-  font-family:var(--font-sans);
-  font-size:13px;font-weight:400;
-  letter-spacing:2.5px;color:rgba(229,216,220,.9);
+.nav-links a span{
+  font-family:var(--font-num);font-size:10px;letter-spacing:.5px;color:#a9ada6;
+  min-width:16px;transition:color .16s
 }
-.hero-meta{
-  display:flex;align-items:center;gap:10px;
-  margin-top:22px;
-  border:1px solid rgba(255,255,255,.2);
-  border-radius:99px;
-  padding:6px 14px;
-  font-size:11px;letter-spacing:1px;
-  color:rgba(240,230,232,.9);
-  width:fit-content;
+.nav-links a:hover{background:#ece7dc;text-decoration:none}
+.nav-links a.active{background:var(--tint);color:var(--brand);font-weight:600}
+.nav-links a.active span{color:var(--brand-mid)}
+.nav-links a.active::before{
+  content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);
+  width:2px;height:16px;border-radius:2px;background:var(--brand)
 }
-.hero-meta-dot{width:5px;height:5px;border-radius:50%;background:var(--gold)}
-.hero-date{
-  margin-top:18px;
+.side-note{
+  margin-top:24px;padding:18px 12px 0;border-top:1px solid var(--line);
+  font-size:11px;line-height:1.9;color:var(--muted)
+}
+.side-note b{display:block;font-weight:600;letter-spacing:.5px;color:var(--brand);margin-bottom:6px}
+
+/* ---------- 5. 欢迎区 ---------- */
+.content{min-width:0}
+.welcome{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px}
+.welcome h2{font-size:21px}
+.welcome p{font-size:12px;color:var(--muted);margin-top:3px}
+
+.summary-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:18px}
+.summary-card{
+  display:block;background:var(--white);border:1px solid var(--line);
+  border-radius:12px;padding:16px 18px 15px;color:var(--ink);
+  transition:border-color .16s,transform .16s,box-shadow .16s;
+  box-shadow:var(--shadow-sm)
+}
+.summary-card:hover{
+  text-decoration:none;border-color:#d3b9bf;transform:translateY(-1px);box-shadow:var(--shadow-md)
+}
+.summary-card .label{font-size:9.5px;letter-spacing:1.8px;color:var(--gold);font-weight:600}
+.summary-card strong{
+  display:block;font-size:18px;font-weight:700;letter-spacing:-.2px;
+  margin:7px 0 2px;line-height:1.5
+}
+.summary-card small{display:block;font-size:11px;color:var(--muted);line-height:1.7}
+
+.lead-note{
+  border-left:3px solid var(--gold);background:#efeade;
+  padding:13px 18px;border-radius:0 8px 8px 0;
+  font-size:13px;line-height:1.95;margin-bottom:18px;color:var(--ink-soft)
+}
+.lead-note strong{color:var(--brand)}
+
+/* ---------- 6. 区块 ---------- */
+.section{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:30px 32px 28px;margin-bottom:18px;
+  scroll-margin-top:24px;box-shadow:var(--shadow-sm)
+}
+.section-heading{
   display:flex;align-items:center;gap:14px;
-  padding-top:18px;
-  border-top:1px solid rgba(255,255,255,.15);
+  padding-bottom:15px;margin-bottom:20px;border-bottom:1px solid var(--line-soft)
 }
-.hero-date-month{font-size:9px;letter-spacing:2px;color:#d8c099}
-.hero-date-num{
-  font-family:var(--font-num);
-  font-size:36px;line-height:1.3;
-  letter-spacing:-.5px;
-  white-space:nowrap;
+.section-number{
+  font-family:var(--font-num);font-style:italic;font-size:27px;line-height:1;
+  color:var(--gold);letter-spacing:-1px
 }
-.hero-date-num em{font-style:normal;color:#c9a877;margin:0 4px;font-size:22px}
-.hero-date-loc{
-  margin-left:auto;
-  font-size:10px;letter-spacing:1px;
-  color:rgba(207,193,197,.8);
-  line-height:1.8;
+.section-heading .en{font-size:9px;letter-spacing:2.2px;color:var(--faint);margin-bottom:1px}
+.section-heading h2{font-size:22px;line-height:1.4}
+.section-heading .tag{
+  margin-left:auto;flex:0 0 auto;white-space:nowrap;
+  font-size:11px;color:var(--brand);background:var(--tint);
+  border:1px solid #efdde1;border-radius:6px;padding:3px 10px
 }
 
-/* ---------- 主办信息 ---------- */
-.org-bar{
-  background:var(--white);
-  border-bottom:1px solid var(--line);
-  padding:14px 20px;
-  font-size:12px;color:var(--ink-soft);
+/* ---------- 7. 通用信息块 ---------- */
+.soft-box{background:var(--paper);border-radius:12px;padding:18px 20px}
+/* 正文顶部“培训须知”独立成卡 */
+.content>.soft-box{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 24px;margin-bottom:18px;box-shadow:var(--shadow-sm)
 }
-.org-bar-inner{max-width:750px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 20px}
-.org-bar-item{display:flex;align-items:center;gap:6px}
-.org-bar-tag{
-  font-size:9px;letter-spacing:1.5px;color:var(--gold);
-  border:1px solid var(--gold-soft);
-  border-radius:4px;padding:1px 6px;font-weight:600;flex-shrink:0;
-}
+.soft-box.brand{background:var(--tint);color:#67404a}
+.soft-box.green{background:#eff4f0;color:var(--green)}
+.soft-box p{font-size:13px;line-height:1.95}
 
-/* ---------- 主内容容器 ---------- */
-.main{max-width:750px;margin:0 auto;padding:0 16px}
-.content-pad{padding-top:16px;padding-bottom:40px}
+.divider{border-top:1px solid var(--line-soft);margin:24px 0}
 
-/* ---------- 关键信息概览 ---------- */
-.overview{margin-bottom:14px}
-.overview-title{
-  display:flex;align-items:center;justify-content:space-between;
-  margin-bottom:12px;
+.note{font-size:11.5px;color:var(--muted);line-height:1.85;margin-top:12px}
+.result{
+  border-top:1px solid var(--line-soft);padding-top:16px;margin-top:22px;
+  font-size:12px;color:var(--muted);line-height:1.9
 }
-.overview-title h2{font-size:20px;font-weight:700;letter-spacing:-.3px}
-.overview-title p{font-size:11px;color:var(--muted)}
+.result strong{color:var(--brand);font-weight:600}
 
-.cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:14px}
-.card{
-  background:var(--white);border:1px solid var(--line);
-  border-radius:12px;padding:14px 13px 13px;
-  box-shadow:var(--shadow-sm);
-  text-decoration:none;color:var(--ink);
-  display:block;
-  transition:transform .15s,border-color .15s;
-}
-.card:active{transform:scale(.97);border-color:#d3b9bf}
-.card-label{
-  font-size:8px;letter-spacing:1.5px;color:var(--gold);font-weight:700;
-  margin-bottom:6px;
-}
-.card-label small{display:none}
-.card strong{
-  display:block;font-size:15px;font-weight:700;
-  line-height:1.5;margin-bottom:2px;
-}
-.card small{font-size:10px;color:var(--muted);line-height:1.6}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
 
-/* 行前必读条 */
-.lead-bar{
-  border-left:3px solid var(--gold);
-  background:linear-gradient(135deg,#efeade,#f5f0e3);
-  padding:13px 15px;border-radius:0 10px 10px 0;
-  font-size:12.5px;line-height:1.9;margin-bottom:14px;
-  color:var(--ink-soft);
+.button{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  min-height:42px;padding:9px 15px;
+  background:var(--white);border:1px solid var(--line);border-radius:8px;
+  font-size:12px;font-weight:500;line-height:1.5;text-decoration:none;
+  transition:background .15s,border-color .15s,color .15s
 }
-.lead-bar strong{color:var(--brand)}
+.button:hover{background:#f3efe5;border-color:#d8cfbc;text-decoration:none}
+.button.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.button.primary:hover{background:var(--brand-dark);border-color:var(--brand-dark)}
+.button.ghost{background:transparent}
 
-/* ---------- 通用内容区 ---------- */
-.info-box{
-  background:var(--white);border:1px solid var(--line);
-  border-radius:var(--radius);padding:16px 17px 15px;
-  margin-bottom:14px;
-  box-shadow:var(--shadow-sm);
-}
-.info-box-title{
-  display:flex;align-items:center;gap:10px;
-  margin-bottom:13px;
-}
-.info-box-title b{font-size:13px;letter-spacing:1px;color:var(--brand)}
-.info-box-title span{font-size:8.5px;letter-spacing:1.8px;color:var(--faint)}
+/* 信息行 */
 .info-row{
-  display:flex;gap:10px;padding:9px 0;
-  border-bottom:1px dashed #e6dfd0;
-  font-size:12.5px;line-height:1.7;
+  display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;
+  padding:11px 0;font-size:13px;border-bottom:1px dashed #e6dfd0
 }
 .info-row:last-child{border-bottom:0}
-.info-row>span{
-  color:var(--muted);font-size:11px;
-  min-width:60px;flex-shrink:0;
-  letter-spacing:.3px;padding-top:1px;
-}
-.info-row>div{min-width:0}
+.info-row>span{color:var(--muted);font-size:12px;letter-spacing:.3px}
 
-/* 操作按钮区 */
-.actions{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:5px;
-  min-height:40px;padding:8px 14px;
-  border-radius:8px;
-  font-size:12px;font-weight:500;
-  line-height:1.5;
-  text-decoration:none;
-  transition:opacity .15s;
-  -webkit-tap-highlight-color:transparent;
+/* 须知列表 */
+.kw-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 26px}
+.kw-list div{padding-left:12px;border-left:2px solid var(--gold-soft)}
+.kw-list b{
+  display:block;font-size:10.5px;font-weight:600;letter-spacing:1.6px;color:var(--brand);
+  margin-bottom:1px
 }
-.btn:active{opacity:.75}
-.btn-primary{background:var(--brand);color:#fff;border:1px solid var(--brand)}
-.btn-ghost{background:var(--white);color:var(--brand);border:1px solid var(--line)}
+.kw-list div{font-size:12.5px;line-height:1.8;color:var(--ink-soft)}
+.kw-box-title{
+  display:flex;align-items:baseline;gap:10px;margin-bottom:16px
+}
+.kw-box-title b{font-size:13px;letter-spacing:1px;color:var(--brand)}
+.kw-box-title span{font-size:9px;letter-spacing:2px;color:var(--faint)}
 
-/* ---------- 区块标题 ---------- */
-.section{
-  background:var(--white);border:1px solid var(--line);
-  border-radius:var(--radius);
-  margin-bottom:14px;
-  box-shadow:var(--shadow-sm);
-  overflow:hidden;
-}
-.section-header{
-  display:flex;align-items:center;gap:10px;
-  padding:16px 17px 13px;
-  border-bottom:1px solid var(--line-soft);
-}
-.section-num{
-  font-family:var(--font-num);font-style:italic;
-  font-size:24px;line-height:1;
-  color:var(--gold);letter-spacing:-.5px;
-  flex-shrink:0;
-}
-.section-header-text{flex:1;min-width:0}
-.section-header-en{font-size:8px;letter-spacing:2px;color:var(--faint);margin-bottom:1px}
-.section-header h2{font-size:17px;font-weight:700;line-height:1.4;letter-spacing:-.2px}
-.section-tag{
-  font-size:10px;color:var(--brand);background:var(--tint);
-  border:1px solid #efdde1;border-radius:5px;
-  padding:2px 8px;white-space:nowrap;flex-shrink:0;
-}
-.section-body{padding:16px 17px}
-
-/* ---------- 须知名单 ---------- */
-.kw-grid{display:grid;gap:10px}
-.kw-item{padding-left:11px;border-left:2px solid var(--gold-soft)}
-.kw-item b{
-  display:block;font-size:10px;font-weight:700;
-  letter-spacing:1.5px;color:var(--brand);margin-bottom:1px;
-}
-.kw-item p{font-size:12px;line-height:1.8;color:var(--ink-soft)}
-
-.about-fold{margin-top:14px;padding-top:13px;border-top:1px solid var(--line-soft)}
+/* 折叠 */
+.about-fold{margin-top:16px;border-top:1px solid var(--line-soft);padding-top:14px}
 .about-fold summary{
-  color:var(--brand);font-size:12px;
-  cursor:pointer;list-style:none;
-  display:flex;align-items:center;gap:6px;
-  width:fit-content;
-  -webkit-tap-highlight-color:transparent;
+  cursor:pointer;color:var(--brand);font-size:12px;min-height:30px;
+  list-style:none;width:fit-content
 }
-.about-fold summary::before{content:"＋";font-size:15px;font-weight:300;transition:transform .2s}
-.about-fold[open] summary::before{content:"－"}
-.about-fold p{font-size:12px;color:#666d67;margin-top:10px;line-height:1.95}
+.about-fold summary::-webkit-details-marker{display:none}
+.about-fold summary::before{content:"＋ ";font-family:var(--font-num)}
+.about-fold[open] summary::before{content:"－ "}
+.about-fold p{font-size:12px;color:#666d67;margin-top:9px;line-height:1.95}
 
-/* ---------- 报到信息 ---------- */
-.checkin-cards{display:grid;gap:10px}
-.ck-card{
-  border:1px solid var(--line);border-radius:12px;
-  padding:15px;
-  background:linear-gradient(180deg,#fffdf8,#fff);
+/* ---------- 8. 报到 · 行程卡 ---------- */
+.travel-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.travel{
+  border:1px solid var(--line);border-radius:12px;padding:18px 18px 16px;
+  background:linear-gradient(180deg,#fffdf8,#fff)
 }
-.ck-card .kicker{
-  font-size:9px;letter-spacing:2px;color:var(--gold);font-weight:600;
-  margin-bottom:7px;
+.travel .kicker{font-size:9.5px;letter-spacing:2px;color:var(--gold);margin-bottom:8px}
+.travel strong{display:block;font-size:14.5px;line-height:1.65}
+.travel p{font-size:12px;color:#5f6760;margin-top:9px;line-height:1.9}
+.travel .metric{
+  font-family:var(--font-num);font-size:27px;line-height:1.4;color:var(--brand);
+  margin-top:8px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap
 }
-.ck-card strong{display:block;font-size:14px;line-height:1.65}
-.ck-card .metric{
-  font-family:var(--font-num);
-  font-size:28px;line-height:1.3;
-  color:var(--brand);margin-top:6px;
-  display:flex;align-items:baseline;gap:6px;
-}
-.ck-card .metric span{
-  font-family:var(--font-sans);
-  font-size:11px;color:var(--muted);
-}
-.ck-card p{
-  font-size:11.5px;color:#5f6760;
-  margin-top:9px;line-height:1.85;
+.travel .metric span{
+  font-family:var(--font-sans);font-size:11px;color:var(--muted);letter-spacing:.3px
 }
 
-/* ---------- 课程表 ---------- */
-.tabs-wrap{
-  position:sticky;top:52px;z-index:50;
-  background:var(--white);
-  padding:10px 0 0;
-  padding-top:calc(10px + env(safe-area-inset-top,0));
-}
+/* ---------- 9. 课程表 ---------- */
 .tabs{
-  display:flex;gap:4px;
-  background:#f1ece1;
-  border:1px solid #e9e2d3;
-  border-radius:10px;
-  padding:3px;
-  overflow-x:auto;
-  -webkit-overflow-scrolling:touch;
-  scrollbar-width:none;
+  display:flex;gap:6px;background:#f1ece1;border:1px solid #e9e2d3;
+  border-radius:11px;padding:4px;margin-bottom:20px
 }
-.tabs::-webkit-scrollbar{display:none}
 .tab{
-  flex:0 0 auto;
-  min-width:90px;
-  border:0;border-radius:7px;
-  background:transparent;
-  padding:9px 10px;
-  font-size:12px;
-  color:#6c736c;
-  text-align:center;
-  white-space:nowrap;
-  transition:background .12s,color .12s;
-  -webkit-tap-highlight-color:transparent;
+  flex:1;min-width:0;border:0;border-radius:8px;background:transparent;
+  padding:9px 8px;font-size:12.5px;color:#6c736c;min-height:40px;
+  transition:background .15s,color .15s,box-shadow .15s;white-space:nowrap
 }
-.tab:active{background:#e5dfd2}
+.tab:hover{color:var(--brand)}
 .tab[aria-selected="true"]{
   background:#fff;color:var(--brand);font-weight:700;
-  box-shadow:0 1px 3px rgba(77,31,40,.12);
+  box-shadow:0 1px 3px rgba(77,31,40,.14)
 }
-.tab small{display:block;font-size:9px;margin-top:1px;opacity:.65;font-weight:400}
-.day-panel[hidden]{display:none!important}
-.day-title{
-  font-size:14px;font-weight:700;
-  padding:12px 0 8px;
-  color:var(--ink);
+.tab small{font-size:10px;margin-left:6px;opacity:.7;font-weight:400}
+
+.day-panel[hidden]{display:none}
+.day-intro{
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;
+  color:var(--muted);font-size:11px;margin-bottom:16px
 }
 
 /* 时间轴 */
-.tl-item{display:grid;grid-template-columns:80px 1fr;gap:0}
-.tl-time{
-  font-family:var(--font-num);
-  font-size:11px;font-weight:700;
-  color:var(--brand);line-height:1.65;
-  padding:2px 8px 0 0;text-align:right;
-  letter-spacing:.2px;
+.timeline-item{display:grid;grid-template-columns:108px minmax(0,1fr)}
+.timeline-item .time{
+  font-family:var(--font-num);font-size:12px;font-weight:700;line-height:1.7;
+  font-variant-numeric:tabular-nums;letter-spacing:.2px;
+  color:var(--brand);padding:1px 18px 0 0;text-align:right
 }
-.tl-body{
-  position:relative;
-  padding:0 0 20px 16px;
-  border-left:1.5px solid var(--line);
+.timeline-body{
+  position:relative;padding:0 0 22px 24px;border-left:1px solid var(--line)
 }
-.tl-body::before{
-  content:"";position:absolute;
-  top:7px;left:-4.5px;
-  width:7px;height:7px;
-  border-radius:50%;background:var(--brand-mid);
-  border:2px solid var(--white);box-sizing:content-box;
+.timeline-body::before{
+  content:"";position:absolute;top:8px;left:-4.5px;
+  width:7px;height:7px;border-radius:50%;background:var(--brand-mid);
+  border:2px solid #fff;box-sizing:content-box
 }
-.tl-item:last-child .tl-body{padding-bottom:4px}
-.tl-body h3{font-size:13.5px;font-weight:600;line-height:1.7}
-.tl-body .sub{display:block;font-size:11px;font-weight:400;color:var(--faint);margin-top:1px}
-.tl-body .loc{font-size:10.5px;color:var(--muted);margin-top:5px}
-.tl-tag{
-  display:inline-block;font-size:9.5px;letter-spacing:.5px;
-  background:var(--tint);color:var(--brand);
-  border-radius:4px;padding:2px 7px;
-  margin-bottom:5px;
+.timeline-item:last-child .timeline-body{padding-bottom:4px;border-color:transparent}
+.timeline-body h3{font-size:14px;line-height:1.7;font-weight:600}
+.timeline-body h3 .h3-sub{
+  display:block;margin-top:1px;font-size:11.5px;font-weight:400;
+  color:var(--faint);line-height:1.7
 }
-.tl-break .tl-body::before{background:#c9c4b6}
-.tl-break .tl-body h3,.tl-break .tl-time{color:#878d85;font-weight:400}
+.timeline-body .teacher{font-size:11px;color:var(--muted);margin-top:5px}
+.timeline-body .unit{
+  display:inline-block;font-size:10px;letter-spacing:.5px;
+  background:var(--tint);color:var(--brand);border-radius:4px;
+  padding:2px 7px;margin-bottom:6px
+}
+.timeline-body details{margin-top:7px;color:#666d67;font-size:12px}
+.timeline-body summary{
+  color:var(--brand);cursor:pointer;font-size:11px;width:fit-content;min-height:28px
+}
+.timeline-body details p{margin-top:6px;line-height:1.95}
+.timeline-item.break .timeline-body::before{background:#c9c4b6}
+.timeline-item.break .timeline-body h3,
+.timeline-item.break .time{color:#878d85;font-weight:400}
 
-.schedule-tip{
-  font-size:11px;color:var(--muted);
-  line-height:1.85;margin-top:14px;
-  padding-top:12px;border-top:1px solid var(--line-soft);
+/* ---------- 10. 用餐 ---------- */
+.meal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.meal-day{
+  border:1px solid var(--line);border-radius:12px;padding:16px 16px 15px;
+  background:linear-gradient(180deg,#fffdf8,#fff)
 }
-.schedule-tip strong{color:var(--brand)}
+.meal-day .day{font-size:10px;letter-spacing:1px;color:var(--gold);font-weight:600}
+.meal-day strong{display:block;font-size:14px;margin:8px 0 6px;line-height:1.6}
+.meal-day p{font-size:11px;color:var(--muted);line-height:1.95}
 
-/* ---------- 用餐 ---------- */
-.meal-list{display:grid;gap:10px}
-.meal-card{
-  border:1px solid var(--line);border-radius:12px;
-  padding:14px 15px;
-  background:linear-gradient(180deg,#fffdf8,#fff);
-  display:grid;grid-template-columns:auto 1fr;gap:0 14px;
-}
-.meal-day-tag{
-  font-size:9px;letter-spacing:.5px;color:var(--gold);font-weight:600;
-  padding-top:2px;line-height:1.6;
-}
-.meal-card strong{grid-column:2;font-size:13.5px;margin-bottom:4px;line-height:1.5}
-.meal-card p{grid-column:2;font-size:11px;color:var(--muted);line-height:1.85}
+.pills{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 0}
+.pill{padding:5px 11px;font-size:11px;background:#eef4ef;color:var(--green);border-radius:6px}
 
-.meal-note{
-  border:1px solid #d8e8da;background:var(--green-bg);
-  border-radius:10px;padding:13px 15px;
-  font-size:12px;line-height:1.9;color:var(--green);
-  margin-top:10px;
+/* ---------- 11. 校园 ---------- */
+.map-layout{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;align-items:start}
+.campus-card{
+  position:relative;overflow:hidden;min-height:270px;
+  display:flex;flex-direction:column;justify-content:space-between;
+  padding:26px;border-radius:14px;color:#fff;
+  background:linear-gradient(145deg,#4d1f28,#7a2f3c 62%,#8a3b49)
 }
-
-/* ---------- 校园地图 ---------- */
-.campus-hero{
-  position:relative;overflow:hidden;
-  border-radius:12px;
-  padding:22px 18px;
-  background:linear-gradient(145deg,var(--brand-dark),var(--brand) 62%,#8a3b49);
-  color:#fff;
+.campus-card::before,.campus-card::after{
+  content:"";position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.13)
 }
-.campus-hero::before,.campus-hero::after{
-  content:"";position:absolute;border-radius:50%;
-  border:1px solid rgba(255,255,255,.1);pointer-events:none;
+.campus-card::before{width:270px;height:270px;right:-80px;top:-80px}
+.campus-card::after{width:196px;height:196px;right:-32px;top:-32px;border-color:rgba(255,255,255,.09)}
+.campus-card .big{
+  position:relative;font-family:var(--font-num);font-size:46px;letter-spacing:5px;line-height:1.2
 }
-.campus-hero::before{width:200px;height:200px;right:-50px;top:-50px}
-.campus-hero::after{width:140px;height:140px;right:-20px;top:-15px;border-color:rgba(255,255,255,.07)}
-.campus-hero .big{
-  position:relative;font-family:var(--font-num);
-  font-size:38px;letter-spacing:5px;line-height:1.2;
-}
-.campus-hero .sub{
-  position:relative;font-size:11px;letter-spacing:1.5px;
-  color:#e8d9dd;margin-top:5px;
-}
-.campus-chips{
-  position:relative;display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;
-}
-.campus-chip{
-  border:1px solid rgba(255,255,255,.2);border-radius:99px;
-  padding:4px 10px;font-size:10px;
-  background:rgba(255,255,255,.05);color:#f3e9eb;
+.campus-card .sub{position:relative;font-size:11px;letter-spacing:2px;color:#e8d9dd;margin-top:6px}
+.campus-card .chips{position:relative;display:flex;flex-wrap:wrap;gap:7px;margin-top:22px}
+.campus-card .chip{
+  border:1px solid rgba(255,255,255,.22);border-radius:99px;
+  padding:5px 11px;font-size:10.5px;background:rgba(255,255,255,.055);color:#f3e9eb
 }
 
-/* 地点条目 */
-.places-list{padding:0;margin-top:16px}
-.place{
-  padding:13px 0;border-bottom:1px solid var(--line-soft);
-  display:grid;grid-template-columns:1fr auto;gap:0 12px;align-items:start;
-}
-.place:last-child{border-bottom:0;padding-bottom:0}
+.place{padding:15px 0;border-bottom:1px solid var(--line-soft)}
 .place:first-child{padding-top:0}
-.place-info{min-width:0;grid-column:1}
-.place .label{font-size:9px;letter-spacing:1.5px;color:var(--gold);font-weight:600}
-.place h3{margin-top:3px;font-size:14px;font-weight:600;line-height:1.5}
-.place p{font-size:11.5px;color:var(--muted);margin-top:2px;line-height:1.8}
-.place-actions{
-  grid-column:2;grid-row:1/3;
-  display:flex;flex-direction:column;gap:6px;
-  align-items:flex-end;justify-content:flex-start;
-  padding-top:14px;flex-shrink:0;
+.place:last-of-type{border-bottom:0;padding-bottom:0}
+.place .label{font-size:9.5px;letter-spacing:1.6px;color:var(--gold);font-weight:600}
+.place h3{margin-top:3px;font-size:15px;line-height:1.6}
+.place p{font-size:11.5px;color:var(--muted);margin-top:2px;line-height:1.85}
+
+.campus-map{
+  display:block;width:100%;margin-top:18px;
+  border:1px solid var(--line);border-radius:12px;background:var(--paper)
+}
+.map-caption{font-size:10.5px;color:var(--muted);margin-top:8px;text-align:center;line-height:1.8}
+.tmap-wrap{
+  width:100%;height:420px;margin-top:16px;
+  border:1px solid var(--line);border-radius:12px;overflow:hidden
+}
+/* H5 版的地图链接卡 */
+.tmap-links{display:grid;grid-template-columns:1fr;gap:9px;margin-top:16px}
+.tmap-link{
+  display:flex;flex-direction:column;gap:2px;
+  border:1px solid var(--line);border-radius:10px;padding:12px 15px;
+  background:var(--paper);text-decoration:none;transition:border-color .16s,background .16s
+}
+.tmap-link:hover{border-color:#d3b9bf;background:var(--tint);text-decoration:none}
+.tmap-link-name{font-size:12.5px;font-weight:600;color:var(--brand)}
+.tmap-link-sub{font-size:10.5px;color:var(--muted)}
+.tmap-link-go{font-size:10.5px;color:var(--brand);margin-top:2px}
+
+/* ---------- 12. 师资 ---------- */
+.faculty-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.faculty{
+  border:1px solid var(--line);border-radius:12px;padding:18px;
+  background:linear-gradient(180deg,#fffdf9,#fff)
+}
+.faculty-head{display:flex;gap:12px;align-items:center}
+.avatar{
+  width:40px;height:40px;flex:0 0 auto;display:grid;place-items:center;
+  border-radius:50%;background:var(--tint);color:var(--brand);
+  font-family:var(--font-serif);font-size:18px
+}
+.faculty h3{font-size:16px;line-height:1.5}
+.faculty .org{font-size:11px;line-height:1.65;color:var(--muted);margin-top:1px}
+.faculty p{font-size:12px;color:#6b7269;margin-top:12px;line-height:1.95}
+
+/* ---------- 13. 名单 ---------- */
+.roster-grid{display:grid;grid-template-columns:1fr;gap:10px;align-items:start}
+.roster details{
+  border:1px solid var(--line);border-radius:11px;background:var(--paper);
+  overflow:hidden;height:fit-content
+}
+.roster summary{
+  display:flex;align-items:center;gap:9px;
+  cursor:pointer;padding:13px 16px;min-height:44px;
+  font-size:13px;font-weight:600;color:var(--brand);list-style:none
+}
+.roster summary::-webkit-details-marker{display:none}
+.roster summary::before{content:"＋";font-family:var(--font-num);font-size:14px}
+.roster details[open] summary::before{content:"－"}
+.roster details[open] summary{border-bottom:1px solid var(--line-soft);background:#fbf8f1}
+.roster .roster-body{padding:10px 14px 14px;background:#fff}
+.roster-table{
+  width:100%;border-collapse:collapse;font-size:11px;line-height:1.6
+}
+.roster-table th,.roster-table td{
+  border-bottom:1px solid var(--line-soft);padding:7px 6px;
+  text-align:left;vertical-align:top
+}
+.roster-table th{color:var(--muted);font-weight:500;font-size:10px;white-space:nowrap}
+.roster-table tr:last-child td{border-bottom:0}
+.roster-table td.num{white-space:nowrap;color:var(--faint);font-family:var(--font-num);width:34px}
+.roster-table th:nth-child(2),.roster-table td:nth-child(2){white-space:nowrap;width:82px;font-weight:600}
+.roster-table th:nth-child(4),.roster-table td:nth-child(4){font-variant-numeric:tabular-nums;white-space:nowrap;width:112px}
+.roster-table td.role{color:var(--brand);white-space:nowrap;font-size:10px;width:92px}
+
+/* ---------- 14. 校园网 / 步骤 ---------- */
+.steps{margin:0;padding:0;list-style:none;counter-reset:step}
+.steps li{
+  counter-increment:step;position:relative;padding-left:30px;
+  margin-bottom:12px;font-size:12.5px;color:#666e66;line-height:1.9
+}
+.steps li::before{
+  content:counter(step);position:absolute;left:0;top:3px;
+  width:20px;height:20px;line-height:20px;text-align:center;
+  border-radius:50%;background:var(--tint);color:var(--brand);
+  font-family:var(--font-num);font-size:11px
+}
+.steps strong{color:var(--ink);font-weight:600}
+
+/* ---------- 15. 行前清单 ---------- */
+.check-head{display:flex;gap:12px;align-items:center;justify-content:space-between;margin:20px 0 10px}
+.check-count{font-size:12px;color:var(--brand);font-variant-numeric:tabular-nums}
+.reset{
+  font-size:11px;border:0;background:none;color:var(--muted);
+  text-decoration:underline;padding:8px;min-height:36px
+}
+.progress{height:4px;border-radius:5px;background:#eae5d9;overflow:hidden;margin-bottom:6px}
+.progress span{display:block;height:100%;width:0;background:var(--green);transition:width .25s}
+.checklist{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}
+.check-item{
+  display:flex;align-items:flex-start;gap:10px;
+  padding:11px 0;border-bottom:1px solid var(--line-soft);
+  cursor:pointer;font-size:13px;line-height:1.7
+}
+.check-item input{margin:5px 0 0;width:17px;height:17px;flex:0 0 auto;accent-color:var(--green)}
+.check-item span{transition:color .2s}
+.check-item small{display:block;color:var(--muted);font-size:10.5px;line-height:1.7}
+.check-item:has(input:checked) span{color:#969c94;text-decoration:line-through}
+.check-item:has(input:checked) small{text-decoration:none}
+
+/* ---------- 16. 联系老师 ---------- */
+.contact-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.contact{background:var(--paper);border-radius:12px;padding:17px 16px}
+.contact h3{font-size:16px}
+.contact .org{font-size:10px;color:var(--muted);margin-top:2px;line-height:1.7}
+.phone{
+  display:block;margin-top:12px;font-size:14px;
+  font-variant-numeric:tabular-nums;white-space:nowrap;letter-spacing:.2px
+}
+.contact .button{width:100%;margin-top:12px;background:#fff;font-size:11px;min-height:38px}
+
+/* ---------- 17. 页脚 / 浮层 ---------- */
+.footer{padding:10px 0 34px;text-align:center;color:var(--muted);font-size:10px;letter-spacing:.8px;line-height:1.9}
+.footer .rule{display:block;width:28px;height:2px;margin:0 auto 14px;background:var(--gold)}
+
+.to-top{
+  position:fixed;right:22px;bottom:24px;z-index:40;
+  width:42px;height:42px;display:grid;place-items:center;
+  border:1px solid var(--line);border-radius:50%;background:#fff;
+  color:var(--brand);font-size:17px;box-shadow:0 6px 20px rgba(45,32,28,.10);
+  opacity:0;pointer-events:none;transition:opacity .2s,transform .2s
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-2px);text-decoration:none}
+
+.toast{
+  position:fixed;left:50%;bottom:30px;z-index:150;transform:translateX(-50%) translateY(6px);
+  max-width:85vw;padding:10px 20px;border-radius:9px;
+  background:rgba(36,41,38,.95);color:#fff;font-size:12px;text-align:center;
+  opacity:0;pointer-events:none;transition:opacity .2s,transform .2s
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ---------- 18. 图片查看器 ---------- */
+dialog{
+  border:0;padding:0;width:min(1100px,96vw);height:min(900px,93dvh);
+  border-radius:13px;overflow:hidden;color:var(--ink);
+  box-shadow:0 24px 100px rgba(0,0,0,.35)
+}
+dialog::backdrop{background:rgba(21,32,25,.72);backdrop-filter:blur(4px)}
+.viewer-head{
+  height:62px;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;
+  gap:12px;border-bottom:1px solid var(--line);background:#fff
+}
+.viewer-head h3{font-size:14px}
+.viewer-tools{display:flex;gap:5px}
+.viewer-tools button{
+  min-width:36px;min-height:36px;padding:5px 9px;
+  background:var(--paper);border:1px solid var(--line);border-radius:6px;font-size:12px
+}
+.viewer-stage{
+  height:calc(100% - 62px);overflow:auto;overscroll-behavior:contain;
+  background:#e8eae5;padding:20px;touch-action:pan-x pan-y pinch-zoom
+}
+.viewer-stage img{display:block;margin:0 auto;width:100%;max-width:none;height:auto}
+.viewer-stage .viewer-hint{font-size:11px;text-align:center;color:var(--muted);margin-bottom:12px}
+
+/* ---------- 19. 辅助 ---------- */
+.skip{position:fixed;left:10px;top:-100px;z-index:200;background:#fff;color:var(--brand);padding:10px}
+.skip:focus{top:10px}
+.print-only{display:none}
+.no-script{margin:15px;padding:12px;background:#fff5df;color:#705d34;font-size:13px}
+
+/* 兼容旧版生成器可能残留的组件 */
+.notice-shortcut{display:flex;align-items:center;gap:10px;border:1px solid #e3ccd2;background:var(--tint);border-radius:10px;padding:12px 16px;margin:0 0 20px;font-size:12px;color:var(--brand)}
+.notice-shortcut:hover{background:#f2e2e6;text-decoration:none}
+.notice-shortcut span{font-size:10px;border-right:1px solid #dcc3ca;padding-right:10px;white-space:nowrap}
+.notice-shortcut b{margin-left:auto;font-size:17px}
+.notice-file{display:flex;align-items:center;gap:16px;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:19px}
+.pdf-badge{flex-shrink:0;width:50px;height:62px;display:grid;place-items:center;border:1px solid #d8bfc5;border-radius:6px;background:var(--tint);color:var(--brand);font:700 13px var(--font-num);letter-spacing:1px}
+.notice-file h3{font-size:14px;line-height:1.8;overflow-wrap:anywhere}
+.notice-file p{font-size:11px;color:var(--muted);margin-top:6px}
+.notice-uses{font-size:13px;margin-bottom:16px;color:#626b64}
+.map-preview{padding:0;border:0;background:#07777a;border-radius:11px;overflow:hidden;display:block;position:relative;width:100%}
+.map-preview img{display:block;width:100%}
+.image-caption{display:block;position:absolute;left:0;bottom:0;width:100%;padding:9px;text-align:center;font-size:11px;background:rgba(0,0,0,.6);color:#fff}
+.weather-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.weather-day{background:var(--paper);border-radius:10px;padding:16px 10px;text-align:center}
+.weather-day .date{font-size:11px;color:var(--muted)}
+.weather-day .cloud{font-size:25px;line-height:1.8;color:#a89775}
+.weather-day .temp{font-family:var(--font-num);font-size:23px;letter-spacing:-1px}
+.weather-day small{font-size:11px;color:var(--muted)}
+.clothes{margin-top:17px;font-size:13px}
+.clothes strong{color:var(--brand)}
+.fee-row{display:flex;gap:20px;justify-content:space-between;align-items:center;background:var(--paper);border-radius:12px;padding:18px 20px;margin-bottom:17px}
+.fee-amount{color:var(--brand);font-size:34px;line-height:1.4;font-family:var(--font-num)}
+.fee-amount small{font-family:var(--font-sans);font-size:12px;color:var(--muted)}
+.fee-row p{font-size:12px;color:var(--muted);max-width:300px}
+.payment-layout{display:grid;grid-template-columns:145px 1fr;gap:23px;align-items:start;margin-top:22px}
+.qr-box{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+.qr-box img{display:block;width:100%}
+.qr-box p{font-size:10px;color:var(--muted);margin-top:8px}
+.file-row{display:flex;align-items:center;gap:14px;border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:10px;background:var(--paper)}
+.file-icon{width:42px;height:42px;flex-shrink:0;display:grid;place-items:center;border-radius:8px;background:var(--tint);color:var(--brand);font:700 11px var(--font-num)}
+.file-row>div:nth-child(2){min-width:0;flex:1}
+.file-row strong{display:block;font-size:13px;overflow-wrap:anywhere}
+.file-row small{font-size:11px;color:var(--muted)}
+.mini-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.mini-tags span{font-size:11px;background:var(--tint);color:var(--brand);padding:4px 9px;border-radius:5px}
+.date-compact{display:none}
+
+/* ---------- 20. 响应式 ---------- */
+@media (min-width:1400px){
+  .wrap{max-width:1220px}
+  .hero-inner{padding-top:60px;padding-bottom:60px}
+  .layout{grid-template-columns:196px minmax(0,1fr);gap:46px}
+  .section{padding:32px 36px 30px}
+}
+
+@media (max-width:1000px){
+  .wrap{padding-left:24px;padding-right:24px}
+  .layout{grid-template-columns:152px minmax(0,1fr);gap:24px}
+  .nav-links a{font-size:12px;gap:9px;padding-left:10px}
+  .section{padding:26px 24px 24px}
+  .hero-inner{grid-template-columns:minmax(0,1fr) 210px;gap:28px}
+  .date-art{padding-left:26px}
+  .date-art .days{font-size:34px}
+  .summary-card{padding:14px 13px}
+  .contact-list{gap:9px}
+  .contact{padding:15px 12px}
+  .phone{font-size:12.5px}
+}
+
+@media (max-width:760px){
+  html{scroll-padding-top:82px}
+  body{font-size:14px}
+  .wrap{padding-left:16px;padding-right:16px}
+  .masthead{height:62px}
+  .identity b{font-size:11px;letter-spacing:1px}
+  .identity small{font-size:8px;letter-spacing:1.2px}
+  .masthead-right{display:none}
+  .seal{width:30px;height:30px;font-size:10px}
+  .hero-inner{display:block;padding-top:30px;padding-bottom:28px}
+  .hero h1{font-size:29px;line-height:1.45;letter-spacing:.8px}
+  .hero h1 span{font-size:13px;letter-spacing:2px;margin-top:12px}
+  .eyebrow{font-size:9px;letter-spacing:2.2px;margin-bottom:12px}
+  .edition{margin-top:20px;font-size:10px}
+  .date-art{
+    border-left:0;border-top:1px solid rgba(255,255,255,.18);
+    margin-top:22px;padding:16px 0 0;
+    display:flex;align-items:center;gap:14px
+  }
+  .date-art .month{font-size:9px;letter-spacing:1.6px}
+  .date-art .days{font-size:25px;line-height:1.2;margin:0}
+  .date-art .days em{font-size:18px;margin:0 3px}
+  .date-art p{font-size:10px;letter-spacing:1px;margin-left:auto;margin-top:0}
+  .hero::before{width:400px;height:400px;top:-40px;right:-200px}
+  .hero::after{width:300px;height:300px;top:8px;right:-160px}
+
+  .organizers{display:grid;gap:6px;font-size:10.5px;padding-top:14px;padding-bottom:14px}
+  .organizers>div{gap:7px}
+  .organizers span{font-size:8.5px;letter-spacing:1px;padding:0 4px}
+
+  .layout{display:block;padding-top:0;padding-bottom:28px}
+  .sidebar{
+    position:sticky;top:0;z-index:45;
+    margin:0 -16px 20px;padding:0 10px;
+    background:rgba(245,242,234,.96);backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);box-shadow:0 3px 10px rgba(45,32,28,.03)
+  }
+  .nav-label,.side-note{display:none}
+  .nav-links{flex-direction:row;gap:2px;overflow-x:auto;padding:6px 0;scrollbar-width:none}
+  .nav-links::-webkit-scrollbar{display:none}
+  .nav-links a{
+    flex:0 0 auto;white-space:nowrap;font-size:12px;
+    padding:9px 11px;min-height:40px;border-radius:6px
+  }
+  .nav-links a span{display:none}
+  .nav-links a.active::before{left:50%;top:auto;bottom:2px;transform:translateX(-50%);width:14px;height:2px}
+
+  .welcome{margin-bottom:14px}
+  .welcome h2{font-size:19px}
+  .welcome p{font-size:11px}
+  .welcome .button{font-size:0;padding:0;width:38px;min-height:38px;flex:0 0 auto}
+  .welcome .button::before{content:"打印";font-size:10px}
+
+  .summary-grid{gap:7px;margin-bottom:14px}
+  .summary-card{padding:11px 10px;border-radius:10px}
+  .summary-card .label{font-size:8.5px;letter-spacing:1px}
+  .summary-card strong{font-size:14px;margin:5px 0 1px;line-height:1.6;white-space:nowrap}
+  .summary-card small{font-size:9px;line-height:1.6}
+  .summary-card .label-en,.date-full{display:none}
+  .date-compact{display:inline}
+
+  .lead-note{font-size:12px;padding:12px 14px;margin-bottom:16px;line-height:1.9}
+
+  .section{
+    padding:20px 18px 20px;border-radius:14px;margin-bottom:14px;scroll-margin-top:78px
+  }
+  .section-heading{gap:10px;padding-bottom:12px;margin-bottom:16px}
+  .section-heading h2{font-size:19px}
+  .section-number{font-size:22px}
+  .section-heading .en{font-size:8px;letter-spacing:1.6px}
+  .section-heading .tag{font-size:9px;padding:2px 7px}
+
+  .soft-box{padding:14px 15px}
+  .soft-box p{font-size:12px;line-height:1.9}
+  .content>.soft-box{padding:16px 15px;margin-bottom:14px}
+  .kw-box-title{margin-bottom:13px}
+  .info-row{grid-template-columns:58px minmax(0,1fr);gap:10px;font-size:12px;padding:10px 0}
+  .info-row>span{font-size:11px}
+  .kw-list{grid-template-columns:1fr;gap:11px}
+  .kw-list div{font-size:12px}
+  .note{font-size:11px}
+
+  .travel-grid{grid-template-columns:1fr;gap:10px}
+  .travel{padding:15px}
+  .travel strong{font-size:13.5px}
+  .travel .kicker{font-size:9px;letter-spacing:1.4px}
+  .travel .metric{font-size:24px}
+  .travel .metric span{font-size:10px}
+  .travel p{font-size:11.5px}
+
+  .tabs{
+    gap:4px;padding:3px;margin-bottom:16px;
+    overflow-x:auto;scrollbar-width:none;flex-wrap:nowrap
+  }
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:0 0 auto;padding:8px 12px;font-size:12px;min-height:38px}
+  .tab small{display:block;margin-left:0;font-size:9px;margin-top:0}
+  .day-intro{font-size:10px}
+
+  .timeline-item{grid-template-columns:88px minmax(0,1fr)}
+  .timeline-item .time{font-size:11px;padding-right:12px}
+  .timeline-body{padding-left:18px;padding-bottom:20px}
+  .timeline-body h3{font-size:13.5px}
+  .timeline-body h3 .h3-sub{font-size:11px}
+  .timeline-body .teacher{font-size:10.5px}
+  .timeline-body details,.timeline-body details p{font-size:11.5px}
+  .timeline-body summary{font-size:10.5px}
+  .timeline-body .unit{font-size:9.5px}
+
+  .meal-grid{grid-template-columns:1fr;gap:9px;margin-bottom:14px}
+  .meal-day{display:grid;grid-template-columns:76px minmax(0,1fr);gap:0 12px;padding:13px 14px;align-items:start}
+  .meal-day .day{font-size:9.5px;letter-spacing:.5px;padding-top:3px}
+  .meal-day strong{font-size:13px;margin:0 0 3px}
+  .meal-day p{font-size:11px;grid-column:2}
+
+  .map-layout{grid-template-columns:1fr;gap:18px}
+  .campus-card{min-height:210px;padding:20px}
+  .campus-card .big{font-size:36px;letter-spacing:4px}
+  .campus-card .chip{font-size:10px;padding:4px 9px}
+  .place{padding:12px 0}
+  .place h3{font-size:14px}
+
+  .faculty-grid{grid-template-columns:1fr;gap:10px}
+  .faculty{padding:16px}
+  .faculty h3{font-size:15px}
+  .faculty p{font-size:11.5px}
+
+  .roster-grid{grid-template-columns:1fr}
+  .roster summary{font-size:12.5px;padding:12px 14px}
+  .roster .roster-body{padding:10px 12px 12px}
+
+  /* 名单表格 -> 卡片 */
+  .roster-table thead{display:none}
+  .roster-table,.roster-table tbody,.roster-table tr,.roster-table td{display:block;width:auto}
+  .roster-table td:nth-child(2),.roster-table td:nth-child(4),
+  .roster-table td:nth-child(5),.roster-table td.num{width:auto;white-space:normal}
+  .roster-table tr{
+    border:1px solid var(--line-soft);border-radius:9px;padding:9px 11px;margin-bottom:8px;background:#fff
+  }
+  .roster-table tr:last-child{margin-bottom:0}
+  .roster-table td{border:0;padding:0;font-size:12px}
+  .roster-table td.num{display:none}
+  .roster-table td:nth-child(2){font-size:14px;font-weight:700;color:var(--ink);margin-bottom:1px}
+  .roster-table td:nth-child(2)::after{
+    content:attr(data-role);
+    display:none
+  }
+  .roster-table td:nth-child(3){font-size:11px;color:var(--muted);line-height:1.7}
+  .roster-table td:nth-child(4){font-size:12px;color:var(--brand);margin-top:3px;letter-spacing:.3px}
+  .roster-table td:nth-child(4)::before{content:"☎ ";color:var(--faint)}
+  .roster-table td:nth-child(5){display:inline-block;margin-top:4px;font-size:9.5px;color:var(--brand);background:var(--tint);border-radius:4px;padding:1px 7px}
+  .roster-table td:nth-child(5):empty{display:none}
+
+  .steps li{font-size:11.5px}
+  .checklist{grid-template-columns:1fr}
+  .check-item{font-size:12.5px}
+  .contact-list{grid-template-columns:1fr;gap:9px}
+  .contact{display:grid;grid-template-columns:1fr auto;gap:0 12px;align-items:center;padding:14px 15px}
+  .contact h3{grid-column:1;font-size:15px}
+  .contact .org{grid-column:1;font-size:10px}
+  .phone{grid-column:1;margin-top:5px;font-size:13.5px}
+  .contact .button{grid-column:2;grid-row:1 / 4;width:auto;margin:0;padding:9px 14px}
+
+  .pills{gap:6px}
+  .pill{font-size:10px;padding:4px 8px}
+  .to-top{right:13px;bottom:16px;width:38px;height:38px}
+  .footer{font-size:9px;padding:8px 0 26px;letter-spacing:.4px}
+  .toast{bottom:20px}
+  .print-label{display:none}
+}
+
+@media (max-width:380px){
+  .wrap{padding-left:12px;padding-right:12px}
+  .sidebar{margin-left:-12px;margin-right:-12px}
+  .section{padding:18px 14px}
+  .hero h1{font-size:26px}
+  .summary-card{padding:10px 8px}
+  .summary-card strong{font-size:12.5px}
+  .timeline-item{grid-template-columns:80px minmax(0,1fr)}
+  .timeline-body{padding-left:14px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+
+/* ---------- 21. 打印 ---------- */
+@media print{
+  @page{size:A4;margin:14mm}
+  body{background:#fff;font-size:11px;color:#111;line-height:1.7}
+  .wrap{max-width:none;padding:0}
+  .masthead{height:46px;border-bottom:1px solid #ddd}
+  .hero{background:var(--brand-dark)!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .hero-inner{padding:18px 20px;display:block}
+  .hero h1{font-size:26px;line-height:1.45}
+  .hero h1 span{font-size:12px;margin-top:8px}
+  .hero .edition{margin-top:10px;font-size:10px}
+  .date-art{display:none}
+  .hero::before,.hero::after{display:none}
+  .organizers{font-size:10px;padding:9px 0;gap:6px 22px}
+  .layout{display:block;padding-top:12px}
+  .sidebar,.welcome .button,.to-top,.toast,dialog,.actions,
+  .contact .button,.reset,.tabs,.viewer-tools,.image-caption,
+  .payment-layout .qr-box,.print-hide,.tmap-wrap,.tmap-caption,.tmap-links{display:none!important}
+  .section{
+    border-radius:0;box-shadow:none;border:1px solid #e3e3e3;
+    padding:14px 16px;margin-bottom:12px;break-inside:auto;scroll-margin:0
+  }
+  .section-heading{break-after:avoid;padding-bottom:8px;margin-bottom:12px}
+  .section-heading h2{font-size:17px}
+  .section-number{font-size:20px}
+  .summary-grid{gap:8px}
+  .summary-card{box-shadow:none}
+  .summary-card strong{font-size:15px}
+  .day-panel[hidden]{display:block!important}
+  .print-only{display:block;margin:10px 0;font-size:13px;color:var(--brand)}
+  .timeline-item{break-inside:avoid;grid-template-columns:96px 1fr}
+  .timeline-body{padding-bottom:12px}
+  .timeline-body details p{display:block}
+  .faculty-grid{grid-template-columns:1fr 1fr}
+  .faculty,.travel,.contact,.weather-day,.meal-day{break-inside:avoid}
+  .payment-layout{grid-template-columns:1fr}
+  .map-layout{grid-template-columns:1fr}
+  .campus-card{background:#4d1f28!important;print-color-adjust:exact;-webkit-print-color-adjust:exact;min-height:0;padding:16px}
+  .campus-card .big{font-size:30px}
+  .contact-list{grid-template-columns:repeat(3,1fr)}
+  .contact{display:block}
+  .phone{font-size:11px}
+  .footer{padding:12px 0 0}
+  .checklist{grid-template-columns:1fr 1fr}
+  .check-item{font-size:10px}
+  .button{display:none}
+  .note{font-size:10px}
+  .section p,.timeline-body details{font-size:10.5px}
+  .roster-table{font-size:9.5px}
+  .roster details{break-inside:avoid}
+  .roster summary{min-height:0;padding:8px 10px}
+  .skip{display:none!important}
+  .about-fold p{display:block}
 }
 
 /* 复制按钮 */
 .copy-btn{
-  display:inline-flex;align-items:center;gap:3px;
-  padding:5px 10px;border-radius:6px;
-  font-size:10.5px;white-space:nowrap;
+  display:inline-flex;align-items:center;gap:4px;
+  padding:5px 10px;border-radius:6px;margin-top:8px;
+  font-size:11px;white-space:nowrap;
   border:1px solid var(--line);background:var(--white);
-  color:var(--ink-soft);text-decoration:none;
+  color:var(--ink-soft);cursor:pointer;
   -webkit-tap-highlight-color:transparent;
   transition:background .12s,border-color .12s,color .12s;
 }
 .copy-btn:active{background:var(--tint);border-color:#d3b9bf}
 .copy-btn.copied{background:#e8f5e9;border-color:#a5d6a7;color:var(--green)}
-.copy-btn svg{width:13px;height:13px;flex-shrink:0}
+.copy-btn svg{flex-shrink:0}
 
-/* 导航卡片 - 替代腾讯地图 */
-.map-cards{display:grid;gap:9px;margin-top:16px}
-.map-card{
-  display:flex;flex-direction:column;gap:2px;
-  border:1px solid var(--line);border-radius:10px;
-  padding:12px 14px;
-  background:var(--paper);text-decoration:none;
-  transition:background .12s;
+/* 手绘地图标注层 */
+.sketch-map-wrap{position:relative;margin-top:16px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.sketch-map-wrap .campus-map{border-radius:0;border:0}
+.map-pin{
+  position:absolute;display:flex;align-items:center;gap:4px;
+  transform:translate(-50%,-100%);cursor:pointer;
+  filter:drop-shadow(0 1px 3px rgba(0,0,0,.3));
 }
-.map-card:active{background:var(--tint)}
-.map-card-name{font-size:12.5px;font-weight:600;color:var(--brand)}
-.map-card-addr{font-size:10.5px;color:var(--muted)}
-.map-card-go{font-size:10.5px;color:var(--brand);margin-top:2px}
-
-/* ---------- 师资 ---------- */
-.fac-list{display:grid;gap:10px}
-.fac-card{
-  border:1px solid var(--line);border-radius:12px;
-  padding:15px;
-  background:linear-gradient(180deg,#fffdf9,#fff);
-  display:flex;gap:12px;
+.map-pin-dot{
+  width:28px;height:36px;position:relative;
 }
-.fac-avatar{
-  width:42px;height:42px;flex-shrink:0;
-  display:grid;place-items:center;
-  border-radius:50%;background:var(--tint);color:var(--brand);
-  font-family:var(--font-serif);font-size:18px;font-weight:700;
+.map-pin-label{
+  background:rgba(255,255,255,.95);
+  border-radius:6px;padding:3px 8px;
+  font-size:10px;font-weight:600;
+  color:var(--brand);white-space:nowrap;
+  box-shadow:0 1px 4px rgba(0,0,0,.12);
+  position:absolute;bottom:calc(100% + 4px);left:50%;
+  transform:translateX(-50%);
+  pointer-events:none;
 }
-.fac-info{flex:1;min-width:0}
-.fac-info h3{font-size:15px;font-weight:700;line-height:1.5}
-.fac-org{font-size:11px;color:var(--muted);margin-top:2px;line-height:1.6}
-.fac-bio{font-size:12px;color:#6b7269;margin-top:8px;line-height:1.85}
-
-/* ---------- 学员名单 ---------- */
-.roster-list{display:grid;gap:8px}
-.roster-item{
-  border:1px solid var(--line);border-radius:11px;
-  background:var(--paper);overflow:hidden;
-}
-.roster-item summary{
-  display:flex;align-items:center;gap:9px;
-  cursor:pointer;
-  padding:13px 15px;
-  font-size:13px;font-weight:600;
-  color:var(--brand);list-style:none;
-  -webkit-tap-highlight-color:transparent;
-  transition:background .12s;
-}
-.roster-item summary::before{content:"＋";font-size:16px;font-weight:300;flex-shrink:0;transition:transform .2s}
-.roster-item[open] summary::before{content:"－"}
-.roster-item[open] summary{background:#fbf8f1}
-.roster-body{padding:4px 13px 13px;background:var(--white)}
-.roster-person{
-  padding:9px 0;border-bottom:1px solid var(--line-soft);
-}
-.roster-person:last-child{border-bottom:0}
-.rp-name{font-size:14px;font-weight:700;color:var(--ink);line-height:1.4}
-.rp-role{
-  display:inline-block;font-size:9.5px;
-  color:var(--brand);background:var(--tint);
-  border-radius:4px;padding:1px 6px;
-  margin-left:4px;vertical-align:middle;
-}
-.rp-unit{font-size:11px;color:var(--muted);margin-top:2px;line-height:1.7}
-.rp-phone{font-size:12px;color:var(--brand);margin-top:3px;letter-spacing:.3px;font-variant-numeric:tabular-nums}
-
-/* ---------- 校园网 ---------- */
-.net-steps{margin:0;padding:0;list-style:none;counter-reset:s}
-.net-steps li{
-  counter-increment:s;
-  position:relative;padding-left:30px;
-  margin-bottom:12px;
-  font-size:12.5px;color:#666e66;line-height:1.85;
-}
-.net-steps li::before{
-  content:counter(s);
-  position:absolute;left:0;top:2px;
-  width:20px;height:20px;line-height:20px;text-align:center;
-  border-radius:50%;background:var(--tint);color:var(--brand);
-  font-family:var(--font-num);font-size:11px;font-weight:700;
-}
-.net-steps strong{color:var(--ink);font-weight:600}
-.net-box{
-  border:1px solid #efdde1;background:var(--tint);
-  border-radius:10px;padding:13px 15px;
-  font-size:12px;color:#67404a;line-height:1.85;
-}
-.net-box strong{color:var(--brand)}
-
-/* ---------- 行前清单 ---------- */
-.chk-head{
-  display:flex;justify-content:space-between;align-items:center;
-  margin:18px 0 8px;
-}
-.chk-count{font-size:12px;color:var(--brand);font-variant-numeric:tabular-nums}
-.chk-reset{font-size:11px;color:var(--muted);text-decoration:underline;padding:6px 0}
-.chk-progress{height:4px;border-radius:5px;background:#eae5d9;overflow:hidden;margin-bottom:4px}
-.chk-progress-bar{display:block;height:100%;width:0;background:var(--green);transition:width .25s}
-.chk-list{display:grid;gap:0}
-.chk-item{
-  display:flex;align-items:flex-start;gap:10px;
-  padding:12px 0;border-bottom:1px solid var(--line-soft);
-  cursor:pointer;
-}
-.chk-item:last-child{border-bottom:0}
-.chk-box{
-  width:20px;height:20px;flex-shrink:0;
-  border:2px solid #ccc;border-radius:5px;
-  margin-top:1px;
-  display:grid;place-items:center;
-  transition:background .15s,border-color .15s;
-}
-.chk-item input{display:none}
-.chk-item input:checked + .chk-box{background:var(--green);border-color:var(--green)}
-.chk-item input:checked + .chk-box::after{content:"✓";color:#fff;font-size:12px;font-weight:700}
-.chk-text{flex:1;min-width:0}
-.chk-text .title{font-size:13px;line-height:1.5;transition:color .2s}
-.chk-item input:checked ~ .chk-text .title{color:#969c94;text-decoration:line-through}
-.chk-text small{display:block;font-size:10.5px;color:var(--muted);margin-top:2px;line-height:1.7}
-
-.prepared-pills{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
-.pill{
-  display:inline-flex;align-items:center;gap:4px;
-  padding:4px 10px;border-radius:6px;
-  font-size:10.5px;background:var(--green-bg);color:var(--green);
+.map-pin-label::after{
+  content:"";position:absolute;top:100%;left:50%;
+  transform:translateX(-50%);
+  border:4px solid transparent;
+  border-top-color:rgba(255,255,255,.95);
 }
 
-/* ---------- 联系老师 ---------- */
-.contact-list{display:grid;gap:10px}
-.contact-card{
-  display:flex;align-items:center;gap:12px;
-  border:1px solid var(--line);border-radius:12px;
-  padding:14px 15px;
-  background:var(--paper);
-}
-.contact-icon{
-  width:42px;height:42px;flex-shrink:0;
-  display:grid;place-items:center;
-  border-radius:50%;background:var(--tint);color:var(--brand);
-  font-family:var(--font-serif);font-size:17px;font-weight:700;
-}
-.contact-info{flex:1;min-width:0}
-.contact-info h3{font-size:15px;font-weight:700;line-height:1.4}
-.contact-org{font-size:10px;color:var(--muted);line-height:1.6;margin-top:1px}
-.contact-phone{
-  display:block;margin-top:5px;
-  font-size:14px;font-variant-numeric:tabular-nums;
-  color:var(--brand);letter-spacing:.3px;
-  text-decoration:none;
-}
-.contact-btn{
-  flex-shrink:0;
-  min-width:0;padding:8px 14px;
-  background:var(--white);
-  border:1px solid var(--line);border-radius:8px;
-  font-size:12px;color:var(--brand);
-  text-decoration:none;
-  white-space:nowrap;
-  -webkit-tap-highlight-color:transparent;
-}
-.contact-btn:active{background:var(--tint)}
-
-/* ---------- 页脚 ---------- */
-.footer{
-  text-align:center;
-  padding:24px 20px 40px;
-  padding-bottom:calc(40px + env(safe-area-inset-bottom,0));
-  color:var(--muted);font-size:10px;
-  letter-spacing:.5px;line-height:2;
-}
-.footer-line{
-  display:block;width:28px;height:2px;
-  margin:0 auto 14px;background:var(--gold);
-}
-
-/* ---------- 回到顶部 ---------- */
-.to-top{
-  position:fixed;right:14px;bottom:20px;z-index:90;
-  width:40px;height:40px;
-  display:grid;place-items:center;
-  border:1px solid var(--line);border-radius:50%;
-  background:#fff;color:var(--brand);font-size:16px;
-  box-shadow:0 4px 16px rgba(45,32,28,.1);
-  opacity:0;pointer-events:none;
-  transition:opacity .25s,transform .25s;
-  text-decoration:none;
-  -webkit-tap-highlight-color:transparent;
-}
-.to-top.show{opacity:1;pointer-events:auto}
-.to-top:active{transform:scale(.9)}
-
-/* Toast */
-.toast{
-  position:fixed;left:50%;bottom:30px;z-index:200;
-  transform:translateX(-50%) translateY(10px);
-  max-width:85vw;padding:10px 20px;
-  border-radius:9px;
-  background:rgba(36,41,38,.94);color:#fff;
-  font-size:12px;text-align:center;
-  opacity:0;pointer-events:none;
-  transition:opacity .2s,transform .2s;
-}
-.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
-
-/* ---------- 响应式微调 ---------- */
-@media (min-width:500px){
-  .cards{grid-template-columns:repeat(3,1fr)}
-  .cards .card-label small{display:inline}
-  .checkin-cards{grid-template-columns:1fr 1fr}
-}
-@media (max-width:360px){
-  html{font-size:15px}
-  .cards{gap:6px}
-  .card{padding:11px 10px}
-  .card strong{font-size:13px}
-  .hero-title{font-size:24px}
-  .section-body{padding:14px 14px}
-  .section-header{padding:14px 14px 12px}
-  .tl-item{grid-template-columns:68px 1fr}
-  .tl-time{font-size:10px;padding-right:6px}
-}
-
-/* 辅助功能 */
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{transition:none!important;animation:none!important}
-}
 </style>
 </head>
-
 <body id="top">
+<a class="skip" href="#main-content">跳至指南正文</a>
+<div class="wrap masthead"><div class="identity"><div class="seal" aria-hidden="true">师培</div><div><b>华东师范大学教师发展学院</b><small>TEACHER DEVELOPMENT · ECNU</small></div></div><div class="masthead-right">上海 · 2026</div></div>
+<header class="hero"><div class="wrap hero-inner"><div><div class="eyebrow">LEARN · REFLECT · LEAD</div><h1>2026年中山市中小学校党组织领导的<br>校长负责制高级研修班<span>参训指南 · 学员手册导读</span></h1><div class="edition"><i aria-hidden="true"></i>以党建引领学校高质量发展</div><div class="hero-date-compact">2026.11.30 — 12.04 · 华东师范大学普陀校区</div></div></div></header>
+<div class="wrap organizers"><div><span>主办</span>华东师范大学教师发展学院</div><div><span>承办</span>教师培训部</div><div><span>对象</span>中山市中小学校党组织书记及校级领导</div><div><span>规模</span>55人 · 6组</div></div>
+<div class="wrap layout">
+<aside class="sidebar" aria-label="指南目录"><div class="nav-label">YOUR GUIDE / 参训导航</div><nav class="nav-links"><a href="#arrival"><span>01</span>报到与住宿</a><a href="#schedule"><span>02</span>课程安排</a><a href="#meals"><span>03</span>用餐安排</a><a href="#campus"><span>04</span>校园坐标</a><a href="#faculty"><span>05</span>师资与参访学校</a><a href="#roster"><span>06</span>学员名单</a><a href="#network"><span>07</span>校园网</a><a href="#packing"><span>08</span>行前清单</a><a href="#contacts"><span>09</span>联系老师</a></nav><div class="side-note"><b>出发前，先看这一页。</b>报到、教室、用餐、餐券都在指南里。有任何问题，直接打给班主任高垚莉老师。</div></aside>
+<main class="content" id="main-content">
+<div class="welcome"><div><h2>欢迎来到上海</h2><p>把行程安排好，把时间留给学习。</p></div><button class="button" id="print-btn" type="button">打印<span class="print-label"> / 保存 PDF</span> ↗</button></div>
+<div class="summary-grid"><a class="summary-card" href="#arrival"><div class="label"><span class="label-en">CHECK-IN / </span>报到</div><strong>11月30日</strong><small>周一 · 全天办理</small></a><a class="summary-card" href="#schedule"><div class="label"><span class="label-en">TRAINING / </span>上课</div><strong>12月1—4日</strong><small>周二至周五 · 四天研修</small></a><a class="summary-card" href="#campus"><div class="label"><span class="label-en">CLASSROOM / </span>教室</div><strong>教师发展学院302</strong><small>华东师范大学普陀校区</small></a></div>
+<div class="lead-note"><strong>行前必读：</strong>11月30日到<strong>维也纳国际酒店（上海金沙江路长风公园店）</strong>报到入住；12月1日 <strong>08:20—08:50</strong> 合影、开班仪式。进入华东师大校门需凭<strong>身份证或扫码登记</strong>，上课提前5分钟进教室。</div>
+<div class="soft-box"><div class="kw-box-title"><b>培训须知</b><span>NOTES FOR PARTICIPANTS</span></div><div class="kw-list"><div><b>时间</b>2026年11月30日—12月4日，11月30日报到，12月4日返程</div><div><b>考勤</b>培训期间每日考勤，有事须向班主任请假</div><div><b>纪律</b>提前5分钟进教室，上课期间手机调至振动</div><div><b>互动</b>积极参与专家和同行间的对话</div><div><b>资料</b>专家课件仅供个人学习，请勿传播</div><div><b>温馨提醒</b>垃圾分类投放，校园建筑物内禁止吸烟</div></div><details class="about-fold"><summary>查看《致学员的一封信》原文</summary><p>欢迎您参加 2026年中山市中小学校党组织领导的校长负责制高级研修班！</p><p>在研修期间，您是主角，每一场“演出”的成功都有赖于您的全情投入。如果您能本着“在哪里坐下就在哪里开怀”的精神，积极参与学习活动，时时处处展现笑容，您一定会充分领会快乐学习的真谛，同时迸发出久埋心中的思想火花。</p><p>在研修期间，您也需要转换角色，以“学生”的状态，遵守培训的各项纪律。所以，请坚决贯彻“团结 紧张 严肃 活泼”的八字方针！</p><p>在研修期间，您也是宾客，我们会为您的学习、生活提供周到的服务，如有任何问题，您可以联系我们。</p></details></div>
 
-<!-- 顶部品牌条 -->
-<div class="topbar" role="banner">
-  <div class="topbar-inner">
-    <div class="topbar-seal" aria-hidden="true">师培</div>
-    <div class="topbar-text">
-      <b>华东师范大学教师发展学院</b>
-      <small>TEACHER DEVELOPMENT · ECNU</small>
-    </div>
-  </div>
+<section class="section" id="arrival"><div class="section-heading"><span class="section-number">01</span><div><div class="en">ARRIVAL & STAY</div><h2>报到与住宿</h2></div><span class="tag">11.30 全天</span></div><div class="soft-box"><div class="info-row"><span>报到地点</span><strong>维也纳国际酒店（上海金沙江路长风公园店）一楼前台</strong></div><div class="info-row"><span>酒店地址</span><div>上海市普陀区怒江路257号</div></div><div class="info-row"><span>前台电话</span><div>021-62578888</div></div><div class="info-row"><span>现场接待</span><div>班主任高垚莉老师 15257833021；如有报到问题可直接联系。</div></div></div><div class="actions"><button type="button" class="button primary" data-copy="维也纳国际酒店（上海金沙江路长风公园店），上海市普陀区怒江路257号，前台电话021-62578888">复制酒店地址</button><a class="button ghost" href="#contacts">联系班主任</a></div><hr class="divider"><div class="travel-grid"><div class="travel"><div class="kicker">CHECK-IN / 报到流程</div><strong>酒店一楼前台办理入住</strong><div class="metric">11.30<span>全天办理</span></div><p><strong>抵达后向前台报“中山党组织书记班”，领取房卡。住宿已由会务组统一预订，无需自行预订。</strong>早餐在酒店一楼，凭餐券就餐。</p></div><div class="travel"><div class="kicker">CAMPUS / 前往校区</div><strong>酒店 → 华东师大普陀校区</strong><div class="metric">302<span>教师发展学院教室</span></div><p>上课地点为普陀校区教师发展学院302教室；入校需凭身份证或扫码登记信息。</p></div></div></section>
+
+<section class="section" id="schedule"><div class="section-heading"><span class="section-number">02</span><div><div class="en">LEARNING SCHEDULE</div><h2>四天，聚焦党建与治理</h2></div><span class="tag">教师发展学院302</span></div><div class="tabs" role="tablist" aria-label="选择培训日期"><button class="tab" type="button" role="tab" id="tab-11.30" aria-controls="day-11.30" aria-selected="true" tabindex="0">11月30日 · 周一</button><button class="tab" type="button" role="tab" id="tab-12.01" aria-controls="day-12.01" aria-selected="false" tabindex="-1">12月1日 · 周二</button><button class="tab" type="button" role="tab" id="tab-12.02" aria-controls="day-12.02" aria-selected="false" tabindex="-1">12月2日 · 周三</button><button class="tab" type="button" role="tab" id="tab-12.03" aria-controls="day-12.03" aria-selected="false" tabindex="-1">12月3日 · 周四</button><button class="tab" type="button" role="tab" id="tab-12.04" aria-controls="day-12.04" aria-selected="false" tabindex="-1">12月4日 · 周五</button></div><div id="day-11.30" class="day-panel" role="tabpanel" aria-labelledby="tab-11.30"><h3 class="print-only">11月30日 · 周一</h3><div class="timeline-item break"><div class="time">全天</div><div class="timeline-body"><h3>报到<span class="h3-sub">学员报到、入住酒店</span></h3><div class="teacher">维也纳国际酒店一楼前台</div></div></div><div class="timeline-item "><div class="time">晚上</div><div class="timeline-body"><h3>班会<span class="h3-sub">学员纪律要求等</span></h3><div class="teacher">教师发展学院302教室</div></div></div></div><div id="day-12.01" class="day-panel" role="tabpanel" aria-labelledby="tab-12.01" hidden><h3 class="print-only">12月1日 · 周二</h3><div class="timeline-item "><div class="time">08:20—08:50</div><div class="timeline-body"><h3>合影、开班仪式<span class="h3-sub">集体合影后举行开班仪式</span></h3><div class="teacher">普陀校区 · 教师发展学院</div></div></div><div class="timeline-item unit1"><div class="time">09:00—11:30</div><div class="timeline-body"><span class="unit">专题讲座</span><h3>党组织领导的中小学发展中需要处理好的六大关系</h3><div class="teacher">主讲：张万朋</div></div></div><div class="timeline-item break"><div class="time">11:30—14:30</div><div class="timeline-body"><h3>午餐与午休<span class="h3-sub">酒店一楼成事园桌餐</span></h3></div></div><div class="timeline-item unit2"><div class="time">14:30—17:00</div><div class="timeline-body"><span class="unit">专题讲座</span><h3>党兴才能兴国 党强才能强国：学习党的二十届五中全会精神的重点、锚点与着力点</h3><div class="teacher">主讲：樊士博</div></div></div><div class="timeline-item break"><div class="time">17:00—18:30</div><div class="timeline-body"><h3>晚餐<span class="h3-sub">河西食堂二楼，凭餐券就餐</span></h3></div></div></div><div id="day-12.02" class="day-panel" role="tabpanel" aria-labelledby="tab-12.02" hidden><h3 class="print-only">12月2日 · 周三</h3><div class="timeline-item unit3"><div class="time">08:30—11:00</div><div class="timeline-body"><span class="unit">专题讲座</span><h3>党组织领导的校长负责制的理念与实践</h3><div class="teacher">主讲：张俊华</div></div></div><div class="timeline-item break"><div class="time">11:00—14:00</div><div class="timeline-body"><h3>午餐与午休<span class="h3-sub">酒店一楼成事园桌餐</span></h3></div></div><div class="timeline-item unit4"><div class="time">14:00—16:00</div><div class="timeline-body"><span class="unit">现场学习</span><h3>学校党建与教育教学工作的融合</h3><div class="teacher">上海市建平中学（上海市实验性示范性高中）</div></div></div></div><div id="day-12.03" class="day-panel" role="tabpanel" aria-labelledby="tab-12.03" hidden><h3 class="print-only">12月3日 · 周四</h3><div class="timeline-item unit5"><div class="time">08:30—11:00</div><div class="timeline-body"><span class="unit">专题讲座</span><h3>以伟大建党精神引领思政铸魂育人</h3><div class="teacher">主讲：刘海军</div></div></div><div class="timeline-item break"><div class="time">11:00—14:00</div><div class="timeline-body"><h3>午餐与午休<span class="h3-sub">酒店一楼成事园桌餐</span></h3></div></div><div class="timeline-item unit6"><div class="time">14:00—16:00</div><div class="timeline-body"><span class="unit">现场学习</span><h3>党建与学校立德树人、产教融合</h3><div class="teacher">上海市商贸旅游学校（中等职业学校）</div></div></div></div><div id="day-12.04" class="day-panel" role="tabpanel" aria-labelledby="tab-12.04" hidden><h3 class="print-only">12月4日 · 周五</h3><div class="timeline-item "><div class="time">上午</div><div class="timeline-body"><h3>结业仪式<span class="h3-sub">结业仪式</span></h3><div class="teacher">教师发展学院302教室</div></div></div><div class="timeline-item break"><div class="time">下午</div><div class="timeline-body"><h3>返程<span class="h3-sub">学员返程</span></h3></div></div></div><div class="result"><strong>带着问题来，带着方法走：</strong>四场专题讲座、两场现场教学，聚焦党组织领导的校长负责制、思政铸魂育人与党建引领学校发展。</div><div class="actions"><button class="button" type="button" id="calendar-btn">下载培训日历 .ics ↗</button></div><p class="note">日程依据已修改的《学员手册》整理；如有现场调整，请留意会务通知。</p></section>
+
+<section class="section" id="meals"><div class="section-heading"><span class="section-number">03</span><div><div class="en">DINING ARRANGEMENTS</div><h2>好好吃饭，安心上课</h2></div></div><div class="meal-grid"><div class="meal-day"><div class="day">11月30日 · 报到日</div><strong>餐食自行安排</strong><p>抵达时间不一<br>不统一安排餐食</p></div><div class="meal-day"><div class="day">12月1—3日 · 上课日</div><strong>早餐 / 午餐 / 晚餐</strong><p>早餐7:00—10:00 酒店一楼<br>午餐11:00—12:30 成事园桌餐<br>晚餐17:00—18:30 河西食堂二楼</p></div><div class="meal-day"><div class="day">12月4日 · 返程日</div><strong>早餐统一安排</strong><p>酒店一楼凭餐券<br>午餐、晚餐返程自理</p></div></div><div class="soft-box green"><p><strong>凭餐券用餐。</strong>早餐在酒店一楼，午餐在酒店一楼成事园桌餐，晚餐在华东师范大学河西食堂二楼。<strong>晚餐餐券已随学员资料袋统一发放</strong>，无需自行打印，到时凭券就餐即可。</p></div><p class="note">具体开餐时间以现场通知为准；报到日与返程日未统一安排的餐食请自理。</p></section>
+
+<section class="section" id="campus"><div class="section-heading"><span class="section-number">04</span><div><div class="en">FIND YOUR WAY</div><h2>校园里的几个坐标</h2></div><span class="tag">普陀校区</span></div><div class="map-layout"><div><div class="campus-card"><div><div class="big">ECNU</div><div class="sub">华东师范大学 · 普陀校区</div></div><div class="chips"><span class="chip">中山北路3663号</span><span class="chip">教师发展学院302</span><span class="chip">河西食堂二楼</span></div></div></div><div class="map-places"><div class="place"><div class="label">STAY / 住宿</div><h3>维也纳国际酒店</h3><p>上海金沙江路长风公园店<br>普陀区怒江路257号 · 021-62578888</p><button class="copy-btn" data-copy="维也纳国际酒店（上海金沙江路长风公园店），上海市普陀区怒江路257号" aria-label="复制酒店地址"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> 复制</button></div><div class="place"><div class="label">LEARN / 上课</div><h3>教师发展学院302教室</h3><p>华东师范大学普陀校区<br>入校凭身份证或扫码登记</p><button class="copy-btn" data-copy="华东师范大学普陀校区，中山北路3663号，教师发展学院302教室" aria-label="复制上课地点"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> 复制</button></div><div class="place"><div class="label">DINE / 就餐</div><h3>成事园 · 河西食堂二楼</h3><p>午餐：酒店一楼成事园桌餐<br>晚餐：河西食堂二楼凭餐券</p><button class="copy-btn" data-copy="华东师范大学河西食堂二楼，中山北路3663号" aria-label="复制食堂地址"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> 复制</button></div><details class="about-fold"><summary>了解华东师范大学与教师发展学院</summary><p>华东师范大学是由国家举办、教育部主管，教育部与上海市人民政府重点共建的综合性研究型大学。学校成立于1951年10月16日，是以大夏大学（1924年）、光华大学（1925年）为基础创办的。1978年学校再次被确认为全国重点大学，1986年被国务院批准成为设立研究生院的33所高等院校之一，1996年列入“211工程”，2006年进入国家“985工程”高校行列，2017年进入国家“世界一流大学”建设高校A类行列。</p><p>华东师范大学教师发展学院（开放教育学院）是一所以在线教育和培训专业化为研究专长和实践特色的实体型学院，确立了“有科研引领、有技术支撑、有质量保障、有社会影响、有文化自信”的发展愿景。学院承担教师培训、成人学历教育、国际合作教育、社会培训等业务，运行“国家级教师培训管理者发展研究中心”等多个国家级平台，推出国内首个微认证项目和多项特色教师培训项目。</p></details></div></div><div class="tmap-wrap" id="campus-tmap"><iframe src="https://map.qq.com/?from=share&type=normal&center=121.4036,31.2287&zoom=15&marker=121.398461,31.231056,维也纳国际酒店|121.408649,31.226253,华东师范大学普陀校区|121.403259,31.230421,河西食堂" width="100%" height="100%" frameborder="0" scrolling="no" allowfullscreen></iframe></div><div class="map-caption tmap-caption">腾讯地图 · 标注点：维也纳国际酒店（紫）· 华东师范大学（红）· 河西食堂（橙）</div><div class="sketch-map-wrap">
+<img class="campus-map" src="campus-map.png" alt="华东师范大学普陀校区手绘地图">
+<!-- 标注：维也纳国际酒店（右上区域，怒江路/金沙江路附近） -->
+<div class="map-pin" style="left:30%;top:12%" title="维也纳国际酒店">
+  <svg width="28" height="36" viewBox="0 0 30 38"><path d="M15 0C6.7 0 0 6.7 0 15c0 10 15 23 15 23s15-13 15-23C30 6.7 23.3 0 15 0z" fill="#792f3d"/><circle cx="15" cy="15" r="5.5" fill="#fff"/></svg>
+  <span class="map-pin-label">维也纳国际酒店</span>
 </div>
-
-<!-- 主视觉 -->
-<header class="hero" role="banner">
-  <div class="hero-inner">
-    <div class="eyebrow">LEARN · REFLECT · LEAD</div>
-    <h1 class="hero-title">2026年中山市中小学校党组织领导的校长负责制高级研修班<span class="hero-title-en">参训指南 · 学员手册导读</span></h1>
-    <div class="hero-meta">
-      <span class="hero-meta-dot" aria-hidden="true"></span>
-      以党建引领学校高质量发展
-    </div>
-    <div class="hero-date">
-      <div>
-        <div class="hero-date-month">2026 / 11.30 — 12.04</div>
-      </div>
-      <div class="hero-date-num">11.30<em>—</em>12.04</div>
-      <div class="hero-date-loc">上海 · 华东师范大学<br>普陀校区</div>
-    </div>
-  </div>
-</header>
-
-<!-- 主办信息 -->
-<div class="org-bar" aria-label="研修班基本信息">
-  <div class="org-bar-inner">
-    <div class="org-bar-item"><span class="org-bar-tag">主办</span>华东师范大学教师发展学院</div>
-    <div class="org-bar-item"><span class="org-bar-tag">承办</span>教师培训部</div>
-    <div class="org-bar-item"><span class="org-bar-tag">对象</span>中山市中小学校党组织书记及校级领导</div>
-    <div class="org-bar-item"><span class="org-bar-tag">规模</span>55人 · 6组</div>
-  </div>
+<!-- 标注：教师发展学院（图下方中部，网院楼位置） -->
+<div class="map-pin" style="left:52%;top:62%" title="教师发展学院302">
+  <svg width="28" height="36" viewBox="0 0 30 38"><path d="M15 0C6.7 0 0 6.7 0 15c0 10 15 23 15 23s15-13 15-23C30 6.7 23.3 0 15 0z" fill="#b3261e"/><circle cx="15" cy="15" r="5.5" fill="#fff"/></svg>
+  <span class="map-pin-label">教师发展学院302</span>
 </div>
-
-<!-- 主内容 -->
-<main class="main" id="main-content">
-<div class="content-pad">
-
-<!-- 快速导航卡片 -->
-<div class="cards">
-  <a class="card" href="#arrival">
-    <div class="card-label"><small>CHECK-IN / </small>报到</div>
-    <strong>11月30日</strong>
-    <small>周一 · 全天办理</small>
-  </a>
-  <a class="card" href="#schedule">
-    <div class="card-label"><small>TRAINING / </small>上课</div>
-    <strong>12月1—4日</strong>
-    <small>周二至周五</small>
-  </a>
-  <a class="card" href="#contacts">
-    <div class="card-label"><small>CONTACT / </small>联系</div>
-    <strong>班主任</strong>
-    <small>高垚莉老师</small>
-  </a>
+<!-- 标注：河西食堂（图左上角） -->
+<div class="map-pin" style="left:22%;top:18%" title="河西食堂二楼">
+  <svg width="28" height="36" viewBox="0 0 30 38"><path d="M15 0C6.7 0 0 6.7 0 15c0 10 15 23 15 23s15-13 15-23C30 6.7 23.3 0 15 0z" fill="#d97706"/><circle cx="15" cy="15" r="5.5" fill="#fff"/></svg>
+  <span class="map-pin-label">河西食堂</span>
 </div>
+</div><div class="map-caption">普陀校区手绘地图 · 教师发展学院在图下方“开放教育学院/教师发展学院【网院楼】”，河西食堂在图左上角</div></section>
 
-<!-- 行前必读 -->
-<div class="lead-bar">
-  <strong>行前必读：</strong>11月30日到<strong>维也纳国际酒店（金沙江路长风公园店）</strong>报到入住；12月1日<strong>08:20—08:50</strong>合影、开班仪式。进入华东师大校门需凭<strong>身份证或扫码登记</strong>，上课提前5分钟进教室。
-</div>
+<section class="section" id="faculty"><div class="section-heading"><span class="section-number">05</span><div><div class="en">MEET THE FACULTY</div><h2>与专家和实践者一起研修</h2></div></div><div class="faculty-grid"><article class="faculty"><div class="faculty-head"><div class="avatar" aria-hidden="true">张</div><div><h3>张万朋</h3><div class="org">华东师范大学教育学部教育管理学系教授、博士生导师</div></div></div><p>教育学博士后。教育部哲学社会科学重大课题攻关项目首席专家、全国教育规划重点课题首席专家，兼任中国教育经济学会常务理事、中国教育管理学会理事、上海市领导科学学会副秘书长。主要研究领域为教育财政、教育政策、教育治理及学校管理，主持多项国家级、省部级课题，在核心期刊发表论文八十余篇。</p></article><article class="faculty"><div class="faculty-head"><div class="avatar" aria-hidden="true">樊</div><div><h3>樊士博</h3><div class="org">华东师范大学马克思主义学院副研究员、纪检监察研究院副院长</div></div></div><p>法学博士。主要从事中共党史与执政党建设研究，聚焦中国共产党的话语叙事与政治认同、党的建设的内在结构与概念创新。近年来在核心期刊发表论文30余篇，主持国家社科基金青年项目及多项省部级课题，主编《党员教育基础教程》等理论读物。</p></article><article class="faculty"><div class="faculty-head"><div class="avatar" aria-hidden="true">张</div><div><h3>张俊华</h3><div class="org">华东师范大学马克思主义学院副教授、研究生导师</div></div></div><p>英国伯明翰大学教育学哲学博士。教育部高校思想政治工作队伍培训研修中心（华东师范大学）副主任，上海市大中小思政课一体化建设教师实训基地负责人，上海市党建研究会特邀研究员。主要研究领域为教育领导与管理、教育研究方法、思想政治教育方法及干部培训。</p></article><article class="faculty"><div class="faculty-head"><div class="avatar" aria-hidden="true">刘</div><div><h3>刘海军</h3><div class="org">华东师范大学马克思主义学院副教授、晨晖学者</div></div></div><p>法学博士。2019年起任教于华东师范大学马克思主义学院，主要从事中国化马克思主义基本理论与实践问题研究、马克思主义分配理论研究。主持上海市哲学社会科学规划青年课题和上海市“晨光计划”项目，论文曾获上海市哲学社会科学优秀成果奖。</p></article><article class="faculty"><div class="faculty-head"><div class="avatar" aria-hidden="true">建</div><div><h3>建平中学</h3><div class="org">参访学校 · 上海市实验性示范性高中</div></div></div><p>始建于1944年，1978年成为首批上海市重点中学，2004年跻身首批上海市实验性示范性高中，是上海市建平教育集团牵头学校。学校坚守“为学生的终身幸福奠基”的教育理想，秉持“人的社会化与个性化和谐发展”办学理念和“合格+特长、规范+选择”办学模式，长期探索分层走班、学分制管理和系列化自主德育，“人人有社团、人人有课题、人人参与社会实践和职业生涯体验”成为鲜明特色，“职业生涯体验”项目获上海市基础教育教学成果特等奖、全国基础教育成果二等奖，“国庆通宵”“南京行”“感动建平”等活动形成品牌。学校党总支积极推进党组织领导的校长负责制，开展党员“四做”活动和“建平青语·书记有约”青年教师对话平台，并与浦东新区特殊教育学校结对帮扶，以高质量党建引领学校高质量发展。</p></article><article class="faculty"><div class="faculty-head"><div class="avatar" aria-hidden="true">商</div><div><h3>商贸旅游学校</h3><div class="org">参访学校 · 中等职业学校</div></div></div><p>黄浦区属公办中等职业学校，首批国家级重点职业学校、上海市优质中职学校，设浦东、浦西两个校区，全日制在校学生近2000人。学校以“向往美好、追求美好”为办学理念，践行“美好教育”，坚持“崇德强技”，以“开放之力、创新之核、精致之美”建设“学生喜欢的现代化、精致化匠心学校”，致力于培养“有能力的好人”。学校设有商贸旅游、数字文创两大专业群，作为同济大学职业技术教育学院实验基地，形成中本贯通、中高职贯通与中职相衔接的人才培养通道；深化产教融合，与老凤祥等企业共建跨专业综合实践课程，建有百余个校外实训基地，并承担世界技能大赛、进博会等技术支持。学校党总支打造“合心党建”品牌，依托南京路今昔博物馆、老闸捕房爱国主义教育基地等“红色之路”资源开展“移动课堂”和课程思政，将党建融入立德树人、师德建设与教育教学全过程，先后获全国中小学中华优秀文化传承学校、全国餐饮职业教育示范校、上海市文明校园等荣誉。</p></article></div></section>
 
-<!-- 培训须知 -->
-<div class="info-box">
-  <div class="info-box-title"><b>培训须知</b><span>NOTES</span></div>
-  <div class="kw-grid">
-    <div class="kw-item"><b>TIME</b><p>2026年11月30日—12月4日</p></div>
-    <div class="kw-item"><b>考勤</b><p>每日考勤，有事须向班主任请假</p></div>
-    <div class="kw-item"><b>纪律</b><p>提前5分钟进教室，手机调至振动</p></div>
-    <div class="kw-item"><b>互动</b><p>积极参与专家和同行间的对话</p></div>
-    <div class="kw-item"><b>资料</b><p>专家课件仅供个人学习，请勿传播</p></div>
-    <div class="kw-item"><b>提醒</b><p>垃圾分类投放，校内建筑物内禁止吸烟</p></div>
-  </div>
-  <details class="about-fold">
-    <summary>查看《致学员的一封信》原文</summary>
-    <p>欢迎您参加 2026年中山市中小学校党组织领导的校长负责制高级研修班！</p>
-    <p>在研修期间，您是主角，每一场"演出"的成功都有赖于您的全情投入。如果您能本着"在哪里坐下就在哪里开怀"的精神，积极参与学习活动，时时处处展现笑容，您一定会充分领会快乐学习的真谛，同时迸发出久埋心中的思想火花。</p>
-    <p>在研修期间，您也需要转换角色，以"学生"的状态，遵守培训的各项纪律。所以，请坚决贯彻"团结 紧张 严肃 活泼"的八字方针！</p>
-    <p>在研修期间，您也是宾客，我们会为您的学习、生活提供周到的服务，如有任何问题，您可以联系我们。</p>
-  </details>
-</div>
+<section class="section" id="roster"><div class="section-heading"><span class="section-number">06</span><div><div class="en">FELLOW PARTICIPANTS</div><h2>同班同行 · 55人6组</h2></div><span class="tag">点击展开分组</span></div><p style="font-size:12px;color:var(--muted);margin-bottom:17px">名单来自您已修改好的学员手册。第一组领队冯能兴，班长董再明；各组均设组长。</p><div class="roster-grid"><details open><summary>第一组 · 9人（冯能兴、董再明）</summary><div class="roster-body"><table class="roster-table"><thead><tr><th>序号</th><th>姓名</th><th>单位</th><th>联系方式</th><th>备注</th></tr></thead><tbody><tr><td class="num">1</td><td>冯能兴</td><td>市教育体育局四级调研员</td><td>13702362232</td><td class="role">领队</td></tr><tr><td class="num">2</td><td>董再明</td><td>中山纪念中学党委书记</td><td>13928139818</td><td class="role">班长</td></tr><tr><td class="num">3</td><td>杨家平</td><td>中山市东升高级中学党总支书记</td><td>13702351109</td><td></td></tr><tr><td class="num">4</td><td>谭海波</td><td>火炬开发区宣传教体文旅系统党委副书记、区宣传办（教体文旅局）副主任（副局长）</td><td>13923339963</td><td class="role">宣传委员</td></tr><tr><td class="num">5</td><td>杨莲冬</td><td>三乡镇教工党委组织委员</td><td>18022002223</td><td class="role">组长</td></tr><tr><td class="num">6</td><td>金锡聪</td><td>阜沙镇牛角小学党支部书记</td><td>13420405673</td><td></td></tr><tr><td class="num">7</td><td>高玉璇</td><td>沙溪镇虎逊小学党支部书记、校长</td><td>13923333213</td><td></td></tr><tr><td class="num">8</td><td>杨石泉</td><td>神湾中学党支部副书记</td><td>13392943987</td><td></td></tr><tr><td class="num">9</td><td>李健</td><td>市教育体育局机关二支部纪律委员、校外教育培训监管科副科长</td><td>13809870720</td><td class="role">工作人员/学员</td></tr></tbody></table></div></details><details><summary>第二组 · 9人（刘尚楠）</summary><div class="roster-body"><table class="roster-table"><thead><tr><th>序号</th><th>姓名</th><th>单位</th><th>联系方式</th><th>备注</th></tr></thead><tbody><tr><td class="num">10</td><td>王锡文</td><td>中山市第一中学党委书记</td><td>13928163368</td><td class="role">学习委员</td></tr><tr><td class="num">11</td><td>杨荣浩</td><td>中山市实验中学党委书记</td><td>13702357510</td><td></td></tr><tr><td class="num">12</td><td>谢柏芳</td><td>中山市东区中学党总支书记</td><td>13928122813</td><td></td></tr><tr><td class="num">13</td><td>刘尚楠</td><td>中山中专党委副书记、校长</td><td>18988592092</td><td class="role">组长</td></tr><tr><td class="num">14</td><td>兰泽融</td><td>中山市建斌职业技术学校党委书记</td><td>13326915928</td><td></td></tr><tr><td class="num">15</td><td>汤剑文</td><td>中山市阳光学校党支部书记、校长</td><td>13322903939</td><td></td></tr><tr><td class="num">16</td><td>杨超</td><td>西区初级中学党支部书记、校长</td><td>15913494949</td><td></td></tr><tr><td class="num">17</td><td>罗恒源</td><td>古镇镇党委委员、古镇镇教育系统党委书记</td><td>18826022648</td><td class="role">副班长</td></tr><tr><td class="num">18</td><td>赖钦辉</td><td>市教育体育局机关五支部纪检委员、审批办副主任</td><td>13560698918</td><td class="role">工作人员/学员</td></tr></tbody></table></div></details><details><summary>第三组 · 9人（郑凤姚）</summary><div class="roster-body"><table class="roster-table"><thead><tr><th>序号</th><th>姓名</th><th>单位</th><th>联系方式</th><th>备注</th></tr></thead><tbody><tr><td class="num">19</td><td>谭子虎</td><td>中山市华侨中学党委委员</td><td>13924913738</td><td></td></tr><tr><td class="num">20</td><td>陈礼兴</td><td>中山市永安中学党委书记</td><td>13590978539</td><td></td></tr><tr><td class="num">21</td><td>何丽娴</td><td>中山市杨仙逸中学党委书记</td><td>18933319233</td><td class="role">生活安全委员</td></tr><tr><td class="num">22</td><td>杨廷桦</td><td>中山市沙溪理工学校党委副书记、校长</td><td>13590792100</td><td></td></tr><tr><td class="num">23</td><td>谢永芳</td><td>石岐街道教育和体育事务中心主任</td><td>13590999695</td><td></td></tr><tr><td class="num">24</td><td>郑凤姚</td><td>中山市香山小学党支部书记</td><td>13420201111</td><td class="role">组长</td></tr><tr><td class="num">25</td><td>黄建喜</td><td>石岐中心小学党总支委员、第二党支部书记</td><td>13392931613</td><td></td></tr><tr><td class="num">26</td><td>贾文杰</td><td>中山一中教育集团港口中学校长</td><td>13823986590</td><td></td></tr><tr><td class="num">27</td><td>黄颖婷</td><td>市教育体育局机关党委委员，秘书科副科长</td><td>13631183139</td><td class="role">工作人员/学员</td></tr></tbody></table></div></details><details><summary>第四组 · 9人（苏少强）</summary><div class="roster-body"><table class="roster-table"><thead><tr><th>序号</th><th>姓名</th><th>单位</th><th>联系方式</th><th>备注</th></tr></thead><tbody><tr><td class="num">28</td><td>王曙东</td><td>中山市第二中学党委副书记、校长</td><td>13702361332</td><td></td></tr><tr><td class="num">29</td><td>王学成</td><td>中山市濠头中学党委书记</td><td>13822728337</td><td></td></tr><tr><td class="num">30</td><td>章利建</td><td>中山市第一职业技术学校党委书记</td><td>18028330838</td><td></td></tr><tr><td class="num">31</td><td>王文儒</td><td>中山市实验小学党总支副书记、校长</td><td>15917281471</td><td></td></tr><tr><td class="num">32</td><td>郎情</td><td>南朗街道云衢中学党总支书记</td><td>18925395975</td><td></td></tr><tr><td class="num">33</td><td>董洪材</td><td>黄圃镇马新初级中学副校长</td><td>18165637229</td><td></td></tr><tr><td class="num">34</td><td>苏少强</td><td>小榄镇宣传教体文旅线党委副书记</td><td>13702456503</td><td class="role">组长</td></tr><tr><td class="num">35</td><td>程洁群</td><td>市教体局机关党委专职副书记</td><td>13590881877</td><td class="role">纪检委员</td></tr><tr><td class="num">36</td><td>巩辉</td><td>市教师发展中心综合部副部长、工会副主席</td><td>18898380567</td><td class="role">工作人员/学员</td></tr></tbody></table></div></details><details><summary>第五组 · 9人（范卫平）</summary><div class="roster-body"><table class="roster-table"><thead><tr><th>序号</th><th>姓名</th><th>单位</th><th>联系方式</th><th>备注</th></tr></thead><tbody><tr><td class="num">37</td><td>黄建锋</td><td>中山市体育运动学校党总支书记、校长</td><td>13923352298</td><td class="role">组织委员</td></tr><tr><td class="num">38</td><td>范卫平</td><td>中山市小榄中学党委书记</td><td>13318298308</td><td class="role">组长</td></tr><tr><td class="num">39</td><td>王宏</td><td>中山市古镇高级中学党总支副书记、校长</td><td>13702796030</td><td></td></tr><tr><td class="num">40</td><td>陈建国</td><td>中山市火炬科学技术学校党委书记</td><td>13928159918</td><td></td></tr><tr><td class="num">41</td><td>何广志</td><td>南区竹秀园中心小学党支部书记、校长</td><td>13702462893</td><td></td></tr><tr><td class="num">42</td><td>吴维雄</td><td>坦洲镇教育党委委员、联一小学党支部书记</td><td>13318259985</td><td></td></tr><tr><td class="num">43</td><td>温永谊</td><td>东凤二中书记、校长</td><td>13726092546</td><td></td></tr><tr><td class="num">44</td><td>梁宝兴</td><td>市教育体育局四支部纪检委员、组织科二级主任科员</td><td>13427092972</td><td class="role">工作人员/学员</td></tr><tr><td class="num">45</td><td>黄泽远</td><td>市教育体育局四级调研员</td><td>13590807366</td><td></td></tr></tbody></table></div></details><details><summary>第六组 · 10人（周建刚）</summary><div class="roster-body"><table class="roster-table"><thead><tr><th>序号</th><th>姓名</th><th>单位</th><th>联系方式</th><th>备注</th></tr></thead><tbody><tr><td class="num">46</td><td>周建刚</td><td>中山市烟洲中学党委书记</td><td>18925393115</td><td class="role">组长</td></tr><tr><td class="num">47</td><td>段文山</td><td>中山市龙山中学党委书记</td><td>13590780105</td><td></td></tr><tr><td class="num">48</td><td>蔡登科</td><td>中山市现代职业技术学校党委委员、党委办主任</td><td>15913331979</td><td></td></tr><tr><td class="num">49</td><td>巫晓丹</td><td>中山市特殊教育学校党委委员、副校长</td><td>13924928960</td><td></td></tr><tr><td class="num">50</td><td>黄燕芬</td><td>横栏镇教育系统党委委员、横栏小学党支部书记、校长</td><td>18938703785</td><td></td></tr><tr><td class="num">51</td><td>蓝海生</td><td>五桂山街道教育党委副书记</td><td>13620388689</td><td></td></tr><tr><td class="num">52</td><td>黄文景</td><td>三角中学党总支部书记</td><td>13590932768</td><td></td></tr><tr><td class="num">53</td><td>肖继文</td><td>板芙镇深湾小学</td><td>13302591917</td><td></td></tr><tr><td class="num">54</td><td>张博</td><td>市教师发展中心数字化学习部研训师</td><td>13924977328</td><td class="role">工作人员/学员</td></tr><tr><td class="num">55</td><td>罗福军</td><td>市教育体育局机关纪委委员、组织科副科长</td><td>15099894680</td><td class="role">工作人员/学员</td></tr></tbody></table></div></details></div></section>
 
-<!-- ===== 01 报到与住宿 ===== -->
-<section class="section" id="arrival" aria-labelledby="arrival-title">
-  <div class="section-header">
-    <span class="section-num" aria-hidden="true">01</span>
-    <div class="section-header-text">
-      <div class="section-header-en">ARRIVAL &amp; STAY</div>
-      <h2 id="arrival-title">报到与住宿</h2>
-    </div>
-    <span class="section-tag">11.30 全天</span>
-  </div>
-  <div class="section-body">
-    <div class="info-box" style="margin-bottom:0;border:0;box-shadow:none;padding:0">
-      <div class="info-row"><span>报到地点</span><div><strong>维也纳国际酒店（上海金沙江路长风公园店）一楼前台</strong></div></div>
-      <div class="info-row"><span>酒店地址</span><div>上海市普陀区怒江路257号</div></div>
-      <div class="info-row"><span>前台电话</span><div>021-62578888</div></div>
-      <div class="info-row"><span>现场接待</span><div>班主任高垚莉老师 152-5783-3021</div></div>
-    </div>
-    <div class="actions">
-      <button class="btn btn-primary" id="copy-addr" type="button">复制酒店地址</button>
-      <a class="btn btn-ghost" href="#contacts">联系班主任</a>
-    </div>
-    <div class="checkin-cards">
-      <div class="ck-card">
-        <div class="kicker">CHECK-IN / 报到流程</div>
-        <strong>酒店一楼前台办理入住</strong>
-        <div class="metric">11.30<span>全天办理</span></div>
-        <p><strong>抵达后向前台报"中山党组织书记班"，领取房卡。</strong>住宿已由会务组统一预订，无需自行预订。早餐在酒店一楼，凭餐券就餐。</p>
-      </div>
-      <div class="ck-card">
-        <div class="kicker">CAMPUS / 前往校区</div>
-        <strong>酒店 → 华东师大普陀校区</strong>
-        <div class="metric">302<span>教师发展学院教室</span></div>
-        <p>上课地点为普陀校区教师发展学院302教室；入校需凭<strong>身份证或扫码登记</strong>信息。</p>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="section" id="network"><div class="section-heading"><span class="section-number">07</span><div><div class="en">CAMPUS NETWORK</div><h2>校园网使用说明</h2></div></div><div class="soft-box brand"><p><strong>出于账号安全，本页不展示密码。</strong>个人用户名与密码请查阅《学员手册》第七部分“校园网使用说明”；纸质手册下发后按表中账号登录。</p></div><ol class="steps" style="margin-top:18px"><li><strong>选择无线信号。</strong>连接 <b>ECNU-GUEST</b>（全部大写）。</li><li><strong>打开登录页面。</strong>浏览器地址栏输入 <a href="https://login.ecnu.edu.cn/" target="_blank" rel="noopener noreferrer">https://login.ecnu.edu.cn/</a>。</li><li><strong>输入账号密码。</strong>使用手册中的用户名与密码登录，注意密码字母要大写。</li></ol><p class="note">账号为个人使用，请勿转发或共用；如遇登录问题，请联系班主任。</p></section>
 
-<!-- ===== 02 课程安排 ===== -->
-<section class="section" id="schedule" aria-labelledby="schedule-title">
-  <div class="section-header">
-    <span class="section-num" aria-hidden="true">02</span>
-    <div class="section-header-text">
-      <div class="section-header-en">LEARNING SCHEDULE</div>
-      <h2 id="schedule-title">四天，聚焦党建与治理</h2>
-    </div>
-    <span class="section-tag">教师发展学院302</span>
-  </div>
-  <div class="tabs-wrap">
-    <div class="tabs" role="tablist" aria-label="选择培训日期">
-      <button class="tab" role="tab" aria-selected="true" aria-controls="day-1" tabindex="0">11月30日<small>周一·报到</small></button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="day-2" tabindex="-1">12月1日<small>周二</small></button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="day-3" tabindex="-1">12月2日<small>周三</small></button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="day-4" tabindex="-1">12月3日<small>周四</small></button>
-      <button class="tab" role="tab" aria-selected="false" aria-controls="day-5" tabindex="-1">12月4日<small>周五</small></button>
-    </div>
-  </div>
-  <div class="section-body">
+<section class="section" id="packing"><div class="section-heading"><span class="section-number">08</span><div><div class="en">READY TO GO</div><h2>出发前，逐项打勾</h2></div></div><div class="soft-box brand"><p><strong>身份证别忘带。</strong>身份证用于入住与入校登记；晚餐餐券已放入学员资料袋，无需自备。是否携带电脑按个人习惯决定，本次课程未统一要求。</p></div><div class="soft-box"><p><strong>上海天气提醒（11月30日—12月4日）：</strong>研修期间上海天气整体温和，白天约 15—24℃，但早晚偏凉（约 11—16℃），昼夜温差较大，建议带一件保暖外套、早晚添加；<strong>12月3日（周四）可能有小雨</strong>，请随身携带雨伞；其余时间以晴到多云为主，适宜出行。</p></div><div class="check-head"><span class="check-count" id="check-count" aria-live="polite">已准备 0 / 5 项</span><button class="reset" id="reset-checklist" type="button">清空勾选</button></div><div class="progress" role="progressbar" aria-label="行前准备进度" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0"><span id="check-progress"></span></div><div class="checklist"><label class="check-item"><input type="checkbox" data-check="id"><span>身份证<small>入住登记、入校登记</small></span></label><label class="check-item"><input type="checkbox" data-check="phone"><span>手机充电器 / 充电宝</span></label><label class="check-item"><input type="checkbox" data-check="coat"><span>薄外套 / 风衣</span></label><label class="check-item"><input type="checkbox" data-check="umbrella"><span>折叠雨伞</span></label><label class="check-item"><input type="checkbox" data-check="medicine"><span>个人常用药品</span></label></div><p class="note" id="storage-note">勾选进度仅保存在当前浏览器，方便您随时接着整理。</p><hr class="divider"><h3 style="font-size:13px">这些材料已备好，无需自带</h3><div class="pills"><span class="pill">✓ 学员手册</span><span class="pill">✓ 晚餐餐券（资料袋内）</span><span class="pill">✓ 教室与住宿信息</span></div></section>
 
-    <!-- Day 1 -->
-    <div class="day-panel" id="day-1" role="tabpanel">
-      <div class="day-title">11月30日 · 周一</div>
-      <div class="tl-item tl-break"><div class="tl-time">全天</div><div class="tl-body"><h3>报到</h3><div class="sub">学员报到、入住酒店</div><div class="loc">维也纳国际酒店一楼前台</div></div></div>
-      <div class="tl-item"><div class="tl-time">晚上</div><div class="tl-body"><h3>班会</h3><div class="sub">学员纪律要求等</div><div class="loc">教师发展学院302教室</div></div></div>
-    </div>
+<section class="section" id="contacts"><div class="section-heading"><span class="section-number">09</span><div><div class="en">WE ARE HERE TO HELP</div><h2>有问题，联系老师</h2></div></div><p style="font-size:12px;color:var(--muted);margin-bottom:17px">报到入住、课程、用餐、请假等问题，均可直接联系以下老师。手机点击即可拨号。</p><div class="contact-list"><article class="contact"><h3>高垚莉</h3><div class="org">班主任 · 华东师范大学教师发展学院</div><a class="phone" href="tel:15257833021">152 5783 3021</a><a class="button" href="tel:15257833021" aria-label="拨打高垚莉老师电话15257833021">拨打电话 ↗</a></article><article class="contact"><h3>王真玲</h3><div class="org">班级联系人 · 华东师范大学教师发展学院</div><a class="phone" href="tel:18901822199">189 0182 2199</a><a class="button" href="tel:18901822199" aria-label="拨打王真玲老师电话18901822199">拨打电话 ↗</a></article><article class="contact"><h3>酒店前台</h3><div class="org">维也纳国际酒店 · 长风公园店</div><a class="phone" href="tel:02162578888">021-62578888</a><a class="button" href="tel:02162578888" aria-label="拨打酒店前台电话02162578888">拨打电话 ↗</a></article></div></section>
 
-    <!-- Day 2 -->
-    <div class="day-panel" id="day-2" role="tabpanel" hidden>
-      <div class="day-title">12月1日 · 周二</div>
-      <div class="tl-item"><div class="tl-time">08:20—08:50</div><div class="tl-body"><h3>合影、开班仪式</h3><div class="sub">集体合影后举行开班仪式</div><div class="loc">普陀校区 · 教师发展学院</div></div></div>
-      <div class="tl-item"><div class="tl-time">09:00—11:30</div><div class="tl-body"><span class="tl-tag">专题讲座</span><h3>党组织领导的中小学发展中需要处理好的六大关系</h3><div class="loc">主讲：张万朋</div></div></div>
-      <div class="tl-item tl-break"><div class="tl-time">11:30—14:30</div><div class="tl-body"><h3>午餐与午休</h3><div class="sub">酒店一楼成事园桌餐</div></div></div>
-      <div class="tl-item"><div class="tl-time">14:30—17:00</div><div class="tl-body"><span class="tl-tag">专题讲座</span><h3>党兴才能兴国 党强才能强国：学习党的二十届五中全会精神的重点、锚点与着力点</h3><div class="loc">主讲：樊士博</div></div></div>
-      <div class="tl-item tl-break"><div class="tl-time">17:00—18:30</div><div class="tl-body"><h3>晚餐</h3><div class="sub">河西食堂二楼，凭餐券就餐</div></div></div>
-    </div>
 
-    <!-- Day 3 -->
-    <div class="day-panel" id="day-3" role="tabpanel" hidden>
-      <div class="day-title">12月2日 · 周三</div>
-      <div class="tl-item"><div class="tl-time">08:30—11:00</div><div class="tl-body"><span class="tl-tag">专题讲座</span><h3>党组织领导的校长负责制的理念与实践</h3><div class="loc">主讲：张俊华</div></div></div>
-      <div class="tl-item tl-break"><div class="tl-time">11:00—14:00</div><div class="tl-body"><h3>午餐与午休</h3><div class="sub">酒店一楼成事园桌餐</div></div></div>
-      <div class="tl-item"><div class="tl-time">14:00—16:00</div><div class="tl-body"><span class="tl-tag">现场学习</span><h3>学校党建与教育教学工作的融合</h3><div class="loc">上海市建平中学（实验性示范性高中）</div></div></div>
-    </div>
 
-    <!-- Day 4 -->
-    <div class="day-panel" id="day-4" role="tabpanel" hidden>
-      <div class="day-title">12月3日 · 周四</div>
-      <div class="tl-item"><div class="tl-time">08:30—11:00</div><div class="tl-body"><span class="tl-tag">专题讲座</span><h3>以伟大建党精神引领思政铸魂育人</h3><div class="loc">主讲：刘海军</div></div></div>
-      <div class="tl-item tl-break"><div class="tl-time">11:00—14:00</div><div class="tl-body"><h3>午餐与午休</h3><div class="sub">酒店一楼成事园桌餐</div></div></div>
-      <div class="tl-item"><div class="tl-time">14:00—16:00</div><div class="tl-body"><span class="tl-tag">现场学习</span><h3>党建与学校立德树人、产教融合</h3><div class="loc">上海市商贸旅游学校（中等职业学校）</div></div></div>
-    </div>
-
-    <!-- Day 5 -->
-    <div class="day-panel" id="day-5" role="tabpanel" hidden>
-      <div class="day-title">12月4日 · 周五</div>
-      <div class="tl-item"><div class="tl-time">上午</div><div class="tl-body"><h3>结业仪式</h3><div class="sub">结业仪式</div><div class="loc">教师发展学院302教室</div></div></div>
-      <div class="tl-item tl-break"><div class="tl-time">下午</div><div class="tl-body"><h3>返程</h3><div class="sub">学员返程</div></div></div>
-    </div>
-
-    <div class="schedule-tip">
-      <strong>带着问题来，带着方法走：</strong>四场专题讲座、两场现场教学，聚焦党组织领导的校长负责制、思政铸魂育人与党建引领学校发展。<br><br>
-      日程依据已修改的《学员手册》整理；如有现场调整，请留意会务通知。
-    </div>
-  </div>
-</section>
-
-<!-- ===== 03 用餐 ===== -->
-<section class="section" id="meals" aria-labelledby="meals-title">
-  <div class="section-header">
-    <span class="section-num" aria-hidden="true">03</span>
-    <div class="section-header-text">
-      <div class="section-header-en">DINING</div>
-      <h2 id="meals-title">好好吃饭，安心上课</h2>
-    </div>
-  </div>
-  <div class="section-body">
-    <div class="meal-list">
-      <div class="meal-card">
-        <div class="meal-day-tag">11月30日<br>报到日</div>
-        <strong>餐食自行安排</strong>
-        <p>抵达时间不一，不统一安排</p>
-      </div>
-      <div class="meal-card">
-        <div class="meal-day-tag">12月1—3日<br>上课日</div>
-        <strong>早餐 / 午餐 / 晚餐</strong>
-        <p>早餐 7:00—10:00 酒店一楼<br>午餐 11:00—12:30 成事园桌餐<br>晚餐 17:00—18:30 河西食堂二楼</p>
-      </div>
-      <div class="meal-card">
-        <div class="meal-day-tag">12月4日<br>返程日</div>
-        <strong>早餐统一安排</strong>
-        <p>酒店一楼凭餐券<br>午餐、晚餐返程自理</p>
-      </div>
-    </div>
-    <div class="meal-note">
-      <strong>凭餐券用餐。</strong>早餐在酒店一楼，午餐在酒店一楼成事园桌餐，晚餐在华东师范大学河西食堂二楼。<strong>晚餐餐券已随学员资料袋统一发放</strong>，无需自行打印，到时凭券就餐即可。
-    </div>
-    <p style="font-size:11px;color:var(--muted);margin-top:10px;line-height:1.85">具体开餐时间以现场通知为准；报到日与返程日未统一安排的餐食请自理。</p>
-  </div>
-</section>
-
-<!-- ===== 04 校园坐标 ===== -->
-<section class="section" id="campus" aria-labelledby="campus-title">
-  <div class="section-header">
-    <span class="section-num" aria-hidden="true">04</span>
-    <div class="section-header-text">
-      <div class="section-header-en">FIND YOUR WAY</div>
-      <h2 id="campus-title">校园里的几个坐标</h2>
-    </div>
-    <span class="section-tag">普陀校区</span>
-  </div>
-  <div class="section-body">
-    <div class="campus-hero">
-      <div class="big">ECNU</div>
-      <div class="sub">华东师范大学 · 普陀校区</div>
-      <div class="campus-chips">
-        <span class="campus-chip">中山北路3663号</span>
-        <span class="campus-chip">教师发展学院302</span>
-        <span class="campus-chip">河西食堂二楼</span>
-      </div>
-    </div>
-    <div class="places-list">
-      <div class="place">
-        <div class="place-info">
-          <div class="label">STAY / 住宿</div>
-          <h3>维也纳国际酒店</h3>
-          <p>金沙江路长风公园店<br>普陀区怒江路257号 · 021-62578888</p>
-        </div>
-        <div class="place-actions">
-          <button class="copy-btn" data-copy="维也纳国际酒店（上海金沙江路长风公园店），普陀区怒江路257号" aria-label="复制酒店地址">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
-            复制
-          </button>
-          <a class="copy-btn" href="https://uri.amap.com/search?keyword=%E7%BB%B4%E4%B8%9D%E7%BA%B3%E5%9B%BD%E9%99%85%E9%85%92%E5%BA%97%EF%BC%88%E4%B8%8A%E6%B5%B7%E9%87%91%E6%B2%99%E6%B1%9F%E8%B7%AF%E9%95%BF%E9%A3%8E%E5%85%AC%E5%9B%AD%E5%BA%97%EF%BC%89" target="_blank" rel="noopener" aria-label="高德地图导航">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            导航
-          </a>
-        </div>
-      </div>
-      <div class="place">
-        <div class="place-info">
-          <div class="label">LEARN / 上课</div>
-          <h3>教师发展学院302教室</h3>
-          <p>华东师范大学普陀校区<br>入校凭身份证或扫码登记</p>
-        </div>
-        <div class="place-actions">
-          <button class="copy-btn" data-copy="华东师范大学普陀校区，中山北路3663号，教师发展学院302教室" aria-label="复制上课地点地址">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
-            复制
-          </button>
-          <a class="copy-btn" href="https://uri.amap.com/search?keyword=%E5%8D%8E%E4%B8%9C%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%EF%BC%88%E6%BE%84%E5%8D%97%E5%85%89%E6%A0%A1%E5%8C%BA%EF%BC%89" target="_blank" rel="noopener" aria-label="高德地图导航">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            导航
-          </a>
-        </div>
-      </div>
-      <div class="place">
-        <div class="place-info">
-          <div class="label">DINE / 就餐</div>
-          <h3>成事园 · 河西食堂二楼</h3>
-          <p>午餐：酒店一楼成事园桌餐<br>晚餐：河西食堂二楼凭餐券</p>
-        </div>
-        <div class="place-actions">
-          <button class="copy-btn" data-copy="华东师范大学河西食堂二楼，中山北路3663号" aria-label="复制食堂地址">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
-            复制
-          </button>
-          <a class="copy-btn" href="https://uri.amap.com/search?keyword=%E5%8D%8E%E4%B8%9C%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%E8%8A%A1%E5%8D%97%E5%B7%A5%E5%8C%85%E4%BA%8C%E6%A5%BC" target="_blank" rel="noopener" aria-label="高德地图导航">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            导航
-          </a>
-        </div>
-      </div>
-    </div>
-
-    <!-- 参访地点导航卡片 -->
-    <div style="font-size:10px;letter-spacing:1.5px;color:var(--faint);margin:16px 0 8px;font-weight:600">参访地点导航</div>
-    <div class="map-cards">
-      <a class="map-card" href="https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%BB%BA%E5%B9%B3%E4%B8%AD%E5%AD%A6" target="_blank" rel="noopener">
-        <span class="map-card-name">上海市建平中学</span>
-        <span class="map-card-addr">浦东新区崮山路517号 · 12月2日参访</span>
-        <span class="map-card-go">高德地图导航 →</span>
-      </a>
-      <a class="map-card" href="https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%95%86%E8%B4%B8%E6%97%85%E6%B8%B8%E5%AD%A6%E6%A0%A1" target="_blank" rel="noopener">
-        <span class="map-card-name">上海市商贸旅游学校</span>
-        <span class="map-card-addr">黄浦区巨鹿路34号 · 12月3日参访</span>
-        <span class="map-card-go">高德地图导航 →</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 05 师资 ===== -->
-<section class="section" id="faculty" aria-labelledby="faculty-title">
-  <div class="section-header">
-    <span class="section-num" aria-hidden="true">05</span>
-    <div class="section-header-text">
-      <div class="section-header-en">FACULTY</div>
-      <h2 id="faculty-title">与专家和实践者一起研修</h2>
-    </div>
-  </div>
-  <div class="section-body">
-    <div class="fac-list">
-      <div class="fac-card">
-        <div class="fac-avatar" aria-hidden="true">张</div>
-        <div class="fac-info">
-          <h3>张万朋</h3>
-          <div class="fac-org">华东师范大学教育学部 · 教授、博导</div>
-          <p class="fac-bio">教育学博士后。教育部哲学社会科学重大课题攻关项目首席专家。主要研究领域为教育财政、教育政策、教育治理及学校管理，发表论文八十余篇。</p>
-        </div>
-      </div>
-      <div class="fac-card">
-        <div class="fac-avatar" aria-hidden="true">樊</div>
-        <div class="fac-info">
-          <h3>樊士博</h3>
-          <div class="fac-org">华东师范大学马克思主义学院 · 副研究员</div>
-          <p class="fac-bio">法学博士。主要从事中共党史与执政党建设研究，聚焦中国共产党的话语叙事与政治认同。主持国家社科基金青年项目，主编《党员教育基础教程》等理论读物。</p>
-        </div>
-      </div>
-      <div class="fac-card">
-        <div class="fac-avatar" aria-hidden="true">张</div>
-        <div class="fac-info">
-          <h3>张俊华</h3>
-          <div class="fac-org">华东师范大学马克思主义学院 · 副教授</div>
-          <p class="fac-bio">英国伯明翰大学教育学哲学博士。教育部高校思想政治工作队伍培训研修中心副主任，上海市党建研究会特邀研究员。主要研究领域为教育领导与管理、思想政治教育方法。</p>
-        </div>
-      </div>
-      <div class="fac-card">
-        <div class="fac-avatar" aria-hidden="true">刘</div>
-        <div class="fac-info">
-          <h3>刘海军</h3>
-          <div class="fac-org">华东师范大学马克思主义学院 · 副教授、晨晖学者</div>
-          <p class="fac-bio">法学博士。主要从事中国化马克思主义基本理论与实践问题研究。主持上海市哲学社会科学规划青年课题，论文曾获上海市哲学社会科学优秀成果奖。</p>
-        </div>
-      </div>
-      <div class="fac-card">
-        <div class="fac-avatar" aria-hidden="true">建</div>
-        <div class="fac-info">
-          <h3>上海市建平中学</h3>
-          <div class="fac-org">参访学校 · 实验性示范性高中</div>
-          <p class="fac-bio">始建于1944年，首批上海市实验性示范性高中。学校党总支积极推进党组织领导的校长负责制，开展党员"四做"活动和"建平青语·书记有约"青年教师对话平台。</p>
-        </div>
-      </div>
-      <div class="fac-card">
-        <div class="fac-avatar" aria-hidden="true">商</div>
-        <div class="fac-info">
-          <h3>上海市商贸旅游学校</h3>
-          <div class="fac-org">参访学校 · 中等职业学校</div>
-          <p class="fac-bio">首批国家级重点职业学校。学校党总支打造"合心党建"品牌，依托南京路今昔博物馆等红色资源开展"移动课堂"，将党建融入立德树人全过程。</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 06 学员名单 ===== -->
-<section class="section" id="roster" aria-labelledby="roster-title">
-  <div class="section-header">
-    <span class="section-num" aria-hidden="true">06</span>
-    <div class="section-header-text">
-      <div class="section-header-en">FELLOW PARTICIPANTS</div>
-      <h2 id="roster-title">同班同行 · 55人6组</h2>
-    </div>
-    <span class="section-tag">点击展开</span>
-  </div>
-  <div class="section-body">
-    <p style="font-size:11.5px;color:var(--muted);margin-bottom:13px;line-height:1.8">第一组领队冯能兴，班长董再明；各组均设组长。</p>
-    <div class="roster-list">
-
-      <details class="roster-item" open>
-        <summary>第一组 · 9人（冯能兴、董再明）</summary>
-        <div class="roster-body">
-          <div class="roster-person"><div class="rp-name">冯能兴 <span class="rp-role">领队</span></div><div class="rp-unit">市教育体育局四级调研员</div><div class="rp-phone">137-0236-2232</div></div>
-          <div class="roster-person"><div class="rp-name">董再明 <span class="rp-role">班长</span></div><div class="rp-unit">中山纪念中学党委书记</div><div class="rp-phone">139-2813-9818</div></div>
-          <div class="roster-person"><div class="rp-name">杨家平</div><div class="rp-unit">中山市东升高级中学党总支书记</div><div class="rp-phone">137-0235-1109</div></div>
-          <div class="roster-person"><div class="rp-name">谭海波 <span class="rp-role">宣传委员</span></div><div class="rp-unit">火炬开发区宣传教体文旅系统党委副书记</div><div class="rp-phone">139-2333-9963</div></div>
-          <div class="roster-person"><div class="rp-name">杨莲冬 <span class="rp-role">组长</span></div><div class="rp-unit">三乡镇教工党委组织委员</div><div class="rp-phone">180-2200-2223</div></div>
-          <div class="roster-person"><div class="rp-name">金锡聪</div><div class="rp-unit">阜沙镇牛角小学党支部书记</div><div class="rp-phone">134-2040-5673</div></div>
-          <div class="roster-person"><div class="rp-name">高玉璇</div><div class="rp-unit">沙溪镇虎逊小学党支部书记、校长</div><div class="rp-phone">139-2333-3213</div></div>
-          <div class="roster-person"><div class="rp-name">杨石泉</div><div class="rp-unit">神湾中学党支部副书记</div><div class="rp-phone">133-9294-3987</div></div>
-          <div class="roster-person"><div class="rp-name">李健 <span class="rp-role">工作人员</span></div><div class="rp-unit">市教育体育局机关二支部纪律委员</div><div class="rp-phone">138-0987-0720</div></div>
-        </div>
-      </details>
-
-      <details class="roster-item">
-        <summary>第二组 · 9人（刘尚楠）</summary>
-        <div class="roster-body">
-          <div class="roster-person"><div class="rp-name">王锡文 <span class="rp-role">学习委员</span></div><div class="rp-unit">中山市第一中学党委书记</div><div class="rp-phone">139-2816-3368</div></div>
-          <div class="roster-person"><div class="rp-name">杨荣浩</div><div class="rp-unit">中山市实验中学党委书记</div><div class="rp-phone">137-0235-7510</div></div>
-          <div class="roster-person"><div class="rp-name">谢柏芳</div><div class="rp-unit">中山市东区中学党总支书记</div><div class="rp-phone">139-2812-2813</div></div>
-          <div class="roster-person"><div class="rp-name">刘尚楠 <span class="rp-role">组长</span></div><div class="rp-unit">中山中专党委副书记、校长</div><div class="rp-phone">189-8859-2092</div></div>
-          <div class="roster-person"><div class="rp-name">兰泽融</div><div class="rp-unit">中山市建斌职业技术学校党委书记</div><div class="rp-phone">133-2691-5928</div></div>
-          <div class="roster-person"><div class="rp-name">汤剑文</div><div class="rp-unit">中山市阳光学校党支部书记、校长</div><div class="rp-phone">133-2290-3939</div></div>
-          <div class="roster-person"><div class="rp-name">杨超</div><div class="rp-unit">西区初级中学党支部书记、校长</div><div class="rp-phone">159-1349-4949</div></div>
-          <div class="roster-person"><div class="rp-name">罗恒源 <span class="rp-role">副班长</span></div><div class="rp-unit">古镇镇党委委员、教育系统党委书记</div><div class="rp-phone">188-2602-2648</div></div>
-          <div class="roster-person"><div class="rp-name">赖钦辉 <span class="rp-role">工作人员</span></div><div class="rp-unit">市教育体育局机关五支部纪检委员</div><div class="rp-phone">135-6069-8918</div></div>
-        </div>
-      </details>
-
-      <details class="roster-item">
-        <summary>第三组 · 9人（郑凤姚）</summary>
-        <div class="roster-body">
-          <div class="roster-person"><div class="rp-name">谭子虎</div><div class="rp-unit">中山市华侨中学党委委员</div><div class="rp-phone">139-2491-3738</div></div>
-          <div class="roster-person"><div class="rp-name">陈礼兴</div><div class="rp-unit">中山市永安中学党委书记</div><div class="rp-phone">135-9097-8539</div></div>
-          <div class="roster-person"><div class="rp-name">何丽娴 <span class="rp-role">生活安全委员</span></div><div class="rp-unit">中山市杨仙逸中学党委书记</div><div class="rp-phone">189-3331-9233</div></div>
-          <div class="roster-person"><div class="rp-name">杨廷桦</div><div class="rp-unit">中山市沙溪理工学校党委副书记、校长</div><div class="rp-phone">135-9079-2100</div></div>
-          <div class="roster-person"><div class="rp-name">谢永芳</div><div class="rp-unit">石岐街道教育和体育事务中心主任</div><div class="rp-phone">135-9099-9695</div></div>
-          <div class="roster-person"><div class="rp-name">郑凤姚 <span class="rp-role">组长</span></div><div class="rp-unit">中山市香山小学党支部书记</div><div class="rp-phone">134-2020-1111</div></div>
-          <div class="roster-person"><div class="rp-name">黄建喜</div><div class="rp-unit">石岐中心小学党总支委员、第二党支部书记</div><div class="rp-phone">133-9293-1613</div></div>
-          <div class="roster-person"><div class="rp-name">贾文杰</div><div class="rp-unit">中山一中教育集团港口中学校长</div><div class="rp-phone">138-2398-6590</div></div>
-          <div class="roster-person"><div class="rp-name">黄颖婷 <span class="rp-role">工作人员</span></div><div class="rp-unit">市教育体育局机关党委委员，秘书科副科长</div><div class="rp-phone">136-3118-3139</div></div>
-        </div>
-      </details>
-
-      <details class="roster-item">
-        <summary>第四组 · 9人（苏少强）</summary>
-        <div class="roster-body">
-          <div class="roster-person"><div class="rp-name">王曙东</div><div class="rp-unit">中山市第二中学党委副书记、校长</div><div class="rp-phone">137-0236-1332</div></div>
-          <div class="roster-person"><div class="rp-name">王学成</div><div class="rp-unit">中山市濠头中学党委书记</div><div class="rp-phone">138-2272-8337</div></div>
-          <div class="roster-person"><div class="rp-name">章利建</div><div class="rp-unit">中山市第一职业技术学校党委书记</div><div class="rp-phone">180-2833-0838</div></div>
-          <div class="roster-person"><div class="rp-name">王文儒</div><div class="rp-unit">中山市实验小学党总支副书记、校长</div><div class="rp-phone">159-1728-1471</div></div>
-          <div class="roster-person"><div class="rp-name">郎情</div><div class="rp-unit">南朗街道云衢中学党总支书记</div><div class="rp-phone">189-2539-5975</div></div>
-          <div class="roster-person"><div class="rp-name">董洪材</div><div class="rp-unit">黄圃镇马新初级中学副校长</div><div class="rp-phone">181-6563-7229</div></div>
-          <div class="roster-person"><div class="rp-name">苏少强 <span class="rp-role">组长</span></div><div class="rp-unit">小榄镇宣传教体文旅线党委副书记</div><div class="rp-phone">137-0245-6503</div></div>
-          <div class="roster-person"><div class="rp-name">程洁群 <span class="rp-role">纪检委员</span></div><div class="rp-unit">市教体局机关党委专职副书记</div><div class="rp-phone">135-9088-1877</div></div>
-          <div class="roster-person"><div class="rp-name">巩辉 <span class="rp-role">工作人员</span></div><div class="rp-unit">市教师发展中心综合部副部长、工会副主席</div><div class="rp-phone">188-9838-0567</div></div>
-        </div>
-      </details>
-
-      <details class="roster-item">
-        <summary>第五组 · 9人（范卫平）</summary>
-        <div class="roster-body">
-          <div class="roster-person"><div class="rp-name">黄建锋 <span class="rp-role">组织委员</span></div><div class="rp-unit">中山市体育运动学校党总支书记、校长</div><div class="rp-phone">139-2335-2298</div></div>
-          <div class="roster-person"><div class="rp-name">范卫平 <span class="rp-role">组长</span></div><div class="rp-unit">中山市小榄中学党委书记</div><div class="rp-phone">133-1829-8308</div></div>
-          <div class="roster-person"><div class="rp-name">王宏</div><div class="rp-unit">中山市古镇高级中学党总支副书记、校长</div><div class="rp-phone">137-0279-6030</div></div>
-          <div class="roster-person"><div class="rp-name">陈建国</div><div class="rp-unit">中山市火炬科学技术学校党委书记</div><div class="rp-phone">139-2815-9918</div></div>
-          <div class="roster-person"><div class="rp-name">何广志</div><div class="rp-unit">南区竹秀园中心小学党支部书记、校长</div><div class="rp-phone">137-0246-2893</div></div>
-          <div class="roster-person"><div class="rp-name">吴维雄</div><div class="rp-unit">坦洲镇教育党委委员、联一小学党支部书记</div><div class="rp-phone">133-1825-9985</div></div>
-          <div class="roster-person"><div class="rp-name">温永谊</div><div class="rp-unit">东凤二中书记、校长</div><div class="rp-phone">137-2609-2546</div></div>
-          <div class="roster-person"><div class="rp-name">梁宝兴 <span class="rp-role">工作人员</span></div><div class="rp-unit">市教育体育局四支部纪检委员、组织科二级主任科员</div><div class="rp-phone">134-2709-2972</div></div>
-          <div class="roster-person"><div class="rp-name">黄泽远</div><div class="rp-unit">市教育体育局四级调研员</div><div class="rp-phone">135-9080-7366</div></div>
-        </div>
-      </details>
-
-      <details class="roster-item">
-        <summary>第六组 · 10人（周建刚）</summary>
-        <div class="roster-body">
-          <div class="roster-person"><div class="rp-name">周建刚 <span class="rp-role">组长</span></div><div class="rp-unit">中山市烟洲中学党委书记</div><div class="rp-phone">189-2539-3115</div></div>
-          <div class="roster-person"><div class="rp-name">段文山</div><div class="rp-unit">中山市龙山中学党委书记</div><div class="rp-phone">135-9078-0105</div></div>
-          <div class="roster-person"><div class="rp-name">蔡登科</div><div class="rp-unit">中山市现代职业技术学校党委委员、党委办主任</div><div class="rp-phone">159-1333-1979</div></div>
-          <div class="roster-person"><div class="rp-name">巫晓丹</div><div class="rp-unit">中山市特殊教育学校党委委员、副校长</div><div class="rp-phone">139-2492-8960</div></div>
-          <div class="roster-person"><div class="rp-name">黄燕芬</div><div class="rp-unit">横栏镇教育系统党委委员、横栏小学党支部书记、校长</div><div class="rp-phone">189-3870-3785</div></div>
-          <div class="roster-person"><div class="rp-name">蓝海生</div><div class="rp-unit">五桂山街道教育党委副书记</div><div class="rp-phone">136-2038-8689</div></div>
-          <div class="roster-person"><div class="rp-name">黄文景</div><div class="rp-unit">三角中学党总支部书记</div><div class="rp-phone">135-9093-2768</div></div>
-          <div class="roster-person"><div class="rp-name">肖继文</div><div class="rp-unit">板芙镇深湾小学</div><div class="rp-phone">133-0259-1917</div></div>
-          <div class="roster-person"><div class="rp-name">张博 <span class="rp-role">工作人员</span></div><div class="rp-unit">市教师发展中心数字化学习部研训师</div><div class="rp-phone">139-2497-7328</div></div>
-          <div class="roster-person"><div class="rp-name">罗福军 <span class="rp-role">工作人员</span></div><div class="rp-unit">市教育体育局机关纪委委员、组织科副科长</div><div class="rp-phone">150-9989-4680</div></div>
-        </div>
-      </details>
-
-    </div>
-  </div>
-</section>
-
-<!-- ===== 07 校园网 ===== -->
-<section class="section" id="network" aria-labelledby="network-title">
-  <div class="section-header">
-    <span class="section-num" aria-hidden="true">07</span>
-    <div class="section-header-text">
-      <div class="section-header-en">CAMPUS NETWORK</div>
-      <h2 id="network-title">校园网使用说明</h2>
-    </div>
-  </div>
-  <div class="section-body">
-    <div class="net-box">
-      <strong>出于账号安全，本页不展示密码。</strong>个人用户名与密码请查阅《学员手册》第七部分"校园网使用说明"；纸质手册下发后按表中账号登录。
-    </div>
-    <ol class="net-steps" style="margin-top:16px">
-      <li><strong>选择无线信号。</strong>连接 <strong>ECNU-GUEST</strong>（全部大写）。</li>
-      <li><strong>打开登录页面。</strong>浏览器地址栏输入 <a href="https://login.ecnu.edu.cn/" style="color:var(--brand)">login.ecnu.edu.cn</a></li>
-      <li><strong>输入账号密码。</strong>使用手册中的用户名与密码登录，注意密码字母要大写。</li>
-    </ol>
-    <p style="font-size:11px;color:var(--muted);margin-top:12px;line-height:1.85">账号为个人使用，请勿转发或共用；如遇登录问题，请联系班主任。</p>
-  </div>
-</section>
-
-<!-- ===== 08 行前清单 ===== -->
-<section class="section" id="packing" aria-labelledby="packing-title">
-  <div class="section-header">
-    <span class="section-num" aria-hidden="true">08</span>
-    <div class="section-header-text">
-      <div class="section-header-en">READY TO GO</div>
-      <h2 id="packing-title">出发前，逐项打勾</h2>
-    </div>
-  </div>
-  <div class="section-body">
-    <div class="net-box" style="margin-bottom:14px">
-      <strong>身份证别忘带。</strong>身份证用于入住与入校登记；晚餐餐券已放入学员资料袋，无需自备。是否携带电脑按个人习惯决定，本次课程未统一要求。
-    </div>
-    <div class="info-box" style="margin-bottom:14px;padding:13px 15px">
-      <p style="font-size:12.5px;line-height:1.9;color:var(--ink-soft)">
-        <strong>上海天气提醒（11月30日—12月4日）：</strong>研修期间整体温和，白天约 <strong>15—24℃</strong>，早晚偏凉（约 <strong>11—16℃</strong>），昼夜温差较大，建议带一件保暖外套。<strong>12月3日（周四）可能有小雨</strong>，请随身携带雨伞。
-      </p>
-    </div>
-
-    <div class="chk-head">
-      <span class="chk-count" id="chk-count" aria-live="polite">已准备 0 / 5 项</span>
-      <button class="chk-reset" id="chk-reset" type="button">清空</button>
-    </div>
-    <div class="chk-progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="5"><span class="chk-progress-bar" id="chk-bar"></span></div>
-
-    <div class="chk-list">
-      <label class="chk-item">
-        <input type="checkbox" data-key="id">
-        <span class="chk-box" aria-hidden="true"></span>
-        <div class="chk-text"><div class="title">身份证</div><small>入住登记、入校登记</small></div>
-      </label>
-      <label class="chk-item">
-        <input type="checkbox" data-key="charger">
-        <span class="chk-box" aria-hidden="true"></span>
-        <div class="chk-text"><div class="title">手机充电器 / 充电宝</div></div>
-      </label>
-      <label class="chk-item">
-        <input type="checkbox" data-key="coat">
-        <span class="chk-box" aria-hidden="true"></span>
-        <div class="chk-text"><div class="title">薄外套 / 风衣</div><small>早晚温差大，注意保暖</small></div>
-      </label>
-      <label class="chk-item">
-        <input type="checkbox" data-key="umbrella">
-        <span class="chk-box" aria-hidden="true"></span>
-        <div class="chk-text"><div class="title">折叠雨伞</div><small>12月3日可能有小雨</small></div>
-      </label>
-      <label class="chk-item">
-        <input type="checkbox" data-key="medicine">
-        <span class="chk-box" aria-hidden="true"></span>
-        <div class="chk-text"><div class="title">个人常用药品</div></div>
-      </label>
-    </div>
-
-    <div class="prepared-pills">
-      <span class="pill">✓ 学员手册</span>
-      <span class="pill">✓ 晚餐餐券（资料袋内）</span>
-      <span class="pill">✓ 教室与住宿信息</span>
-    </div>
-    <p style="font-size:10px;color:var(--faint);margin-top:10px;line-height:1.7">勾选进度保存在手机浏览器中，方便随时查看。</p>
-  </div>
-</section>
-
-<!-- ===== 09 联系老师 ===== -->
-<section class="section" id="contacts" aria-labelledby="contacts-title">
-  <div class="section-header">
-    <span class="section-num" aria-hidden="true">09</span>
-    <div class="section-header-text">
-      <div class="section-header-en">CONTACT US</div>
-      <h2 id="contacts-title">有问题，联系老师</h2>
-    </div>
-  </div>
-  <div class="section-body">
-    <p style="font-size:11.5px;color:var(--muted);margin-bottom:14px;line-height:1.85">报到入住、课程、用餐、请假等问题，均可直接联系。手机点击即可拨号。</p>
-    <div class="contact-list">
-      <div class="contact-card">
-        <div class="contact-icon" aria-hidden="true">高</div>
-        <div class="contact-info">
-          <h3>高垚莉</h3>
-          <div class="contact-org">班主任 · 华东师范大学教师发展学院</div>
-          <a class="contact-phone" href="tel:15257833021">152-5783-3021</a>
-        </div>
-        <a class="contact-btn" href="tel:15257833021" aria-label="拨打高垚莉老师电话">拨打</a>
-      </div>
-      <div class="contact-card">
-        <div class="contact-icon" aria-hidden="true">王</div>
-        <div class="contact-info">
-          <h3>王真玲</h3>
-          <div class="contact-org">班级联系人 · 华东师范大学教师发展学院</div>
-          <a class="contact-phone" href="tel:18901822199">189-0182-2199</a>
-        </div>
-        <a class="contact-btn" href="tel:18901822199" aria-label="拨打王真玲老师电话">拨打</a>
-      </div>
-      <div class="contact-card">
-        <div class="contact-icon" aria-hidden="true">酒</div>
-        <div class="contact-info">
-          <h3>酒店前台</h3>
-          <div class="contact-org">维也纳国际酒店 · 长风公园店</div>
-          <a class="contact-phone" href="tel:02162578888">021-6257-8888</a>
-        </div>
-        <a class="contact-btn" href="tel:02162578888" aria-label="拨打酒店前台电话">拨打</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 页脚 -->
-<footer class="footer">
-  <span class="footer-line" aria-hidden="true"></span>
-  相聚上海 · 以党建引领学校高质量发展<br>
-  2026年中山市中小学校党组织领导的<br>校长负责制高级研修班<br>
-  <span style="color:#979b95">指南整理日期：2026年11月28日</span>
-</footer>
-
-</main>
-</main>
-
-<!-- 回到顶部 -->
-<a class="to-top" href="#top" id="toTop" aria-label="返回顶部">↑</a>
-
-<!-- Toast提示 -->
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-
+<div class="footer"><span class="rule"></span>相聚上海 · 以党建引领学校高质量发展<br>2026年中山市中小学校党组织领导的校长负责制高级研修班<br><span style="letter-spacing:0;color:#979b95">指南整理日期：2026年11月28日 · 内容依据已修改的学员手册</span></div>
+</main></div>
+<a class="to-top" href="#top" aria-label="返回顶部">↑</a><div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
-(function(){
-'use strict';
-
-// ---- Toast ----
-var toastTimer;
-function toast(msg){
-  var el=document.getElementById('toast');
-  el.textContent=msg;
-  el.classList.add('show');
-  clearTimeout(toastTimer);
-  toastTimer=setTimeout(function(){el.classList.remove('show')},2200);
-}
-
-// ---- 复制按钮（通用：地图地标 + 酒店地址） ----
+(()=>{'use strict';
+const $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(s));
+let toastTimer;function toast(m){$('#toast').textContent=m;$('#toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').classList.remove('show'),2500)}
+const tabs=$$('[role="tab"]');function selectTab(t){tabs.forEach(x=>{const a=x===t;x.setAttribute('aria-selected',String(a));x.tabIndex=a?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!a})}tabs.forEach((t,i)=>{t.addEventListener('click',()=>selectTab(t));t.addEventListener('keydown',e=>{let n;if(e.key==='ArrowRight'||e.key==='ArrowLeft')n=tabs[(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length];if(e.key==='Home')n=tabs[0];if(e.key==='End')n=tabs[tabs.length-1];if(n){e.preventDefault();selectTab(n);n.focus()}})});
+const checks=$$('[data-check]'),key='zs-party-secretary-guide-packing-v1';let saved={};let ok=true;try{saved=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch(e){ok=false}if(typeof saved!=='object')saved={};checks.forEach(c=>c.checked=saved[c.dataset.check]===true);function refresh(persist=true){const done=checks.filter(c=>c.checked).length;$('#check-count').textContent='已准备 '+done+' / '+checks.length+' 项';$('#check-progress').style.width=done/checks.length*100+'%';$('.progress').setAttribute('aria-valuenow',done);if(persist){try{localStorage.setItem(key,JSON.stringify(Object.fromEntries(checks.map(c=>[c.dataset.check,c.checked]))))}catch(e){ok=false}}if(!ok)$('#storage-note').textContent='当前浏览器无法保存进度，勾选在本次打开期间有效。'}checks.forEach(c=>c.addEventListener('change',()=>refresh()));$('#reset-checklist').addEventListener('click',()=>{checks.forEach(c=>c.checked=false);refresh();toast('已清平行前清单勾选')});refresh(false);
+// 复制按钮（含地图地标复制）
 document.querySelectorAll('.copy-btn').forEach(function(btn){
   btn.addEventListener('click',function(e){
     e.preventDefault();
@@ -1404,113 +988,33 @@ document.querySelectorAll('.copy-btn').forEach(function(btn){
     if(!text) return;
     if(navigator.clipboard&&window.isSecureContext){
       navigator.clipboard.writeText(text).then(function(){
-        showCopyFeedback(btn);
+        showCopyOk(btn);
       }).catch(function(){
-        doCopy(text,btn);
+        fallbackCopy(text,btn);
       });
     }else{
-      doCopy(text,btn);
+      fallbackCopy(text,btn);
     }
   });
 });
-function doCopy(text,btn){
+function fallbackCopy(text,btn){
   var ta=document.createElement('textarea');
   ta.value=text;ta.style.cssText='position:fixed;left:0;top:0;opacity:0';
   document.body.appendChild(ta);ta.select();
-  try{document.execCommand('copy');showCopyFeedback(btn)}catch(e){}
+  try{document.execCommand('copy');showCopyOk(btn)}catch(e){}
   document.body.removeChild(ta);
 }
-function showCopyFeedback(btn){
-  if(btn.tagName==='BUTTON'){
-    var orig=btn.innerHTML;
-    btn.classList.add('copied');
-    btn.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:13px;height:13px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg> 已复制';
-    setTimeout(function(){btn.classList.remove('copied');btn.innerHTML=orig},1600);
-  }
+function showCopyOk(btn){
+  var orig=btn.innerHTML;
+  btn.classList.add('copied');
+  btn.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="14" height="14"><polyline points="20 6 9 17 4 12"/></svg> 已复制';
+  setTimeout(function(){btn.classList.remove('copied');btn.innerHTML=orig},1600);
   toast('地址已复制，可粘贴到地图App中打开');
 }
-
-// ---- Tab切换（课程表） ----
-var tabs=document.querySelectorAll('.tab');
-tabs.forEach(function(tab,i){
-  tab.addEventListener('click',function(){
-    var targetId=tab.getAttribute('aria-controls');
-    // 更新tab状态
-    tabs.forEach(function(t){
-      t.setAttribute('aria-selected','false');
-      t.tabIndex=-1;
-    });
-    tab.setAttribute('aria-selected','true');
-    tab.tabIndex=0;
-    // 切换面板
-    document.querySelectorAll('.day-panel').forEach(function(p){
-      p.hidden=true;
-    });
-    var panel=document.getElementById(targetId);
-    if(panel) panel.hidden=false;
-  });
-});
-
-// ---- 行前清单（localStorage） ----
-var checks=document.querySelectorAll('.chk-item input');
-var storageKey='zs-party-secretary-guide-v2';
-var saved={};
-try{saved=JSON.parse(localStorage.getItem(storageKey)||'{}')}catch(e){}
-checks.forEach(function(c){
-  if(saved[c.dataset.key]) c.checked=true;
-  c.addEventListener('change',function(){
-    refreshChecklist();
-  });
-});
-function refreshChecklist(){
-  var done=0;
-  checks.forEach(function(c){if(c.checked)done++});
-  var total=checks.length;
-  document.getElementById('chk-count').textContent='已准备 '+done+' / '+total+' 项';
-  document.getElementById('chk-bar').style.width=(done/total*100)+'%';
-  try{
-    var obj={};
-    checks.forEach(function(c){obj[c.dataset.key]=c.checked});
-    localStorage.setItem(storageKey,JSON.stringify(obj));
-  }catch(e){}
-}
-refreshChecklist();
-
-document.getElementById('chk-reset').addEventListener('click',function(){
-  checks.forEach(function(c){c.checked=false});
-  refreshChecklist();
-  toast('已清空勾选');
-});
-
-// ---- 回到顶部 ----
-var toTopBtn=document.getElementById('toTop');
-var scrollTicking=false;
-window.addEventListener('scroll',function(){
-  if(!scrollTicking){
-    scrollTicking=true;
-    requestAnimationFrame(function(){
-      toTopBtn.classList.toggle('show',window.scrollY>600);
-      scrollTicking=false;
-    });
-  }
-},{passive:true});
-
-// ---- 学员名单折叠平滑滚动 ----
-document.querySelectorAll('.roster-item summary').forEach(function(sum){
-  sum.addEventListener('click',function(){
-    var details=sum.parentElement;
-    // 延迟滚动以等待展开
-    setTimeout(function(){
-      if(details.open){
-        var rect=details.getBoundingClientRect();
-        if(rect.top<60||rect.top>window.innerHeight){
-          details.scrollIntoView({behavior:'smooth',block:'start'});
-        }
-      }
-    },50);
-  });
-});
-
+const events=[['20261130','20261201','报到入住','维也纳国际酒店（上海金沙江路长风公园店），上海市普陀区怒江路257号','全天报到，前台办理入住。',true],['20261201T082000','20261201T085000','合影、开班仪式','华东师范大学普陀校区教师发展学院','08:20-08:50 合影、开班仪式。'],['20261201T090000','20261201T113000','专题讲座：党组织领导的中小学发展中的六大关系','教师发展学院302教室','主讲：张万朋。'],['20261201T143000','20261201T170000','专题讲座：学习党的二十届五中全会精神','教师发展学院302教室','主讲：樊士博。'],['20261202T083000','20261202T110000','专题讲座：党组织领导的校长负责制的理念与实践','教师发展学院302教室','主讲：张俊华。'],['20261202T140000','20261202T160000','现场学习：学校党建与教育教学工作的融合','上海市建平中学',''],['20261203T083000','20261203T110000','专题讲座：以伟大建党精神引领思政铸魂育人','教师发展学院302教室','主讲：刘海军。'],['20261203T140000','20261203T160000','现场学习：党建与学校立德树人、产教融合','上海市商贸旅游学校',''],['20261204','20261205','结业仪式与返程','教师发展学院302教室','上午结业仪式，下午返程。',true]];
+$('#calendar-btn').addEventListener('click',()=>{const esc=s=>String(s).replace(/\\/g,'\\\\').replace(/\n/g,'\\n').replace(/,/g,'\\,').replace(/;/g,'\\;');const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//ECNU//ZS Party Secretary Guide//ZH-CN','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:2026年中山市党组织领导的校长负责制高级研修班','X-WR-TIMEZONE:Asia/Shanghai','BEGIN:VTIMEZONE','TZID:Asia/Shanghai','BEGIN:STANDARD','DTSTART:19700101T000000','TZOFFSETFROM:+0800','TZOFFSETTO:+0800','TZNAME:CST','END:STANDARD','END:VTIMEZONE'];events.forEach((e,i)=>{lines.push('BEGIN:VEVENT','UID:zs-guide-'+i+'@ecnu','DTSTAMP:20261128T000000Z',(e[5]?'DTSTART;VALUE=DATE:':'DTSTART;TZID=Asia/Shanghai:')+e[0],(e[5]?'DTEND;VALUE=DATE:':'DTEND;TZID=Asia/Shanghai:')+e[1],'SUMMARY:'+esc(e[2]),'LOCATION:'+esc(e[3]),'DESCRIPTION:'+esc(e[4]),'END:VEVENT')});lines.push('END:VCALENDAR');const enc=new TextEncoder();function fold(l){let p='',n=0,o=[];for(const c of l){const k=enc.encode(c).length;if(n+k>75){o.push(p);p=' '+c;n=1+k}else{p+=c;n+=k}}o.push(p);return o.join('\r\n')}const blob=new Blob([lines.map(fold).join('\r\n')+'\r\n'],{type:'text/calendar;charset=utf-8'}),u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download='中山党组织书记班-培训日历.ics';a.click();setTimeout(()=>URL.revokeObjectURL(u),1500);toast('培训日历已下载')});
+const links=$$('.nav-links a');let pending=false;function nav(){pending=false;let id='arrival';$$('main section[id]').forEach(s=>{if(s.getBoundingClientRect().top<=130)id=s.id});links.forEach(a=>{const on=a.hash==='#'+id;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});$('.to-top').classList.toggle('show',window.scrollY>500)}window.addEventListener('scroll',()=>{if(!pending){pending=true;requestAnimationFrame(nav)}},{passive:true});nav();
+let before=[];window.addEventListener('beforeprint',()=>{before=$$('details').map(d=>[d,d.open]);before.forEach(([d])=>d.open=true)});window.addEventListener('afterprint',()=>before.forEach(([d,v])=>d.open=v));$('#print-btn').addEventListener('click',()=>window.print());
 })();
 </script>
 </body>
