@@ -482,15 +482,40 @@ hr{border:0}
   background:rgba(255,255,255,.05);color:#f3e9eb;
 }
 
+/* 地点条目 */
 .places-list{padding:0;margin-top:16px}
-.place{padding:13px 0;border-bottom:1px solid var(--line-soft)}
+.place{
+  padding:13px 0;border-bottom:1px solid var(--line-soft);
+  display:grid;grid-template-columns:1fr auto;gap:0 12px;align-items:start;
+}
 .place:last-child{border-bottom:0;padding-bottom:0}
 .place:first-child{padding-top:0}
+.place-info{min-width:0;grid-column:1}
 .place .label{font-size:9px;letter-spacing:1.5px;color:var(--gold);font-weight:600}
 .place h3{margin-top:3px;font-size:14px;font-weight:600;line-height:1.5}
 .place p{font-size:11.5px;color:var(--muted);margin-top:2px;line-height:1.8}
+.place-actions{
+  grid-column:2;grid-row:1/3;
+  display:flex;flex-direction:column;gap:6px;
+  align-items:flex-end;justify-content:flex-start;
+  padding-top:14px;flex-shrink:0;
+}
 
-/* 地图链接卡片 - 替代腾讯地图 */
+/* 复制按钮 */
+.copy-btn{
+  display:inline-flex;align-items:center;gap:3px;
+  padding:5px 10px;border-radius:6px;
+  font-size:10.5px;white-space:nowrap;
+  border:1px solid var(--line);background:var(--white);
+  color:var(--ink-soft);text-decoration:none;
+  -webkit-tap-highlight-color:transparent;
+  transition:background .12s,border-color .12s,color .12s;
+}
+.copy-btn:active{background:var(--tint);border-color:#d3b9bf}
+.copy-btn.copied{background:#e8f5e9;border-color:#a5d6a7;color:var(--green)}
+.copy-btn svg{width:13px;height:13px;flex-shrink:0}
+
+/* 导航卡片 - 替代腾讯地图 */
 .map-cards{display:grid;gap:9px;margin-top:16px}
 .map-card{
   display:flex;flex-direction:column;gap:2px;
@@ -972,42 +997,69 @@ hr{border:0}
     </div>
     <div class="places-list">
       <div class="place">
-        <div class="label">STAY / 住宿</div>
-        <h3>维也纳国际酒店</h3>
-        <p>金沙江路长风公园店<br>普陀区怒江路257号 · 021-62578888</p>
+        <div class="place-info">
+          <div class="label">STAY / 住宿</div>
+          <h3>维也纳国际酒店</h3>
+          <p>金沙江路长风公园店<br>普陀区怒江路257号 · 021-62578888</p>
+        </div>
+        <div class="place-actions">
+          <button class="copy-btn" data-copy="维也纳国际酒店（上海金沙江路长风公园店），普陀区怒江路257号" aria-label="复制酒店地址">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+            复制
+          </button>
+          <a class="copy-btn" href="https://uri.amap.com/search?keyword=%E7%BB%B4%E4%B8%9D%E7%BA%B3%E5%9B%BD%E9%99%85%E9%85%92%E5%BA%97%EF%BC%88%E4%B8%8A%E6%B5%B7%E9%87%91%E6%B2%99%E6%B1%9F%E8%B7%AF%E9%95%BF%E9%A3%8E%E5%85%AC%E5%9B%AD%E5%BA%97%EF%BC%89" target="_blank" rel="noopener" aria-label="高德地图导航">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            导航
+          </a>
+        </div>
       </div>
       <div class="place">
-        <div class="label">LEARN / 上课</div>
-        <h3>教师发展学院302教室</h3>
-        <p>华东师范大学普陀校区<br>入校凭身份证或扫码登记</p>
+        <div class="place-info">
+          <div class="label">LEARN / 上课</div>
+          <h3>教师发展学院302教室</h3>
+          <p>华东师范大学普陀校区<br>入校凭身份证或扫码登记</p>
+        </div>
+        <div class="place-actions">
+          <button class="copy-btn" data-copy="华东师范大学普陀校区，中山北路3663号，教师发展学院302教室" aria-label="复制上课地点地址">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+            复制
+          </button>
+          <a class="copy-btn" href="https://uri.amap.com/search?keyword=%E5%8D%8E%E4%B8%9C%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%EF%BC%88%E6%BE%84%E5%8D%97%E5%85%89%E6%A0%A1%E5%8C%BA%EF%BC%89" target="_blank" rel="noopener" aria-label="高德地图导航">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            导航
+          </a>
+        </div>
       </div>
       <div class="place">
-        <div class="label">DINE / 就餐</div>
-        <h3>成事园 · 河西食堂二楼</h3>
-        <p>午餐：酒店一楼成事园桌餐<br>晚餐：河西食堂二楼凭餐券</p>
+        <div class="place-info">
+          <div class="label">DINE / 就餐</div>
+          <h3>成事园 · 河西食堂二楼</h3>
+          <p>午餐：酒店一楼成事园桌餐<br>晚餐：河西食堂二楼凭餐券</p>
+        </div>
+        <div class="place-actions">
+          <button class="copy-btn" data-copy="华东师范大学河西食堂二楼，中山北路3663号" aria-label="复制食堂地址">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+            复制
+          </button>
+          <a class="copy-btn" href="https://uri.amap.com/search?keyword=%E5%8D%8E%E4%B8%9C%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%E8%8A%A1%E5%8D%97%E5%B7%A5%E5%8C%85%E4%BA%8C%E6%A5%BC" target="_blank" rel="noopener" aria-label="高德地图导航">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            导航
+          </a>
+        </div>
       </div>
     </div>
 
-    <!-- 导航卡片（替代地图JS，在微信中更可靠） -->
+    <!-- 参访地点导航卡片 -->
+    <div style="font-size:10px;letter-spacing:1.5px;color:var(--faint);margin:16px 0 8px;font-weight:600">参访地点导航</div>
     <div class="map-cards">
-      <a class="map-card" href="https://uri.amap.com/search?keyword=%E7%BB%B4%E4%B8%9D%E7%BA%B3%E5%9B%BD%E9%99%85%E9%85%92%E5%BA%97%EF%BC%88%E4%B8%8A%E6%B5%B7%E9%87%91%E6%B2%99%E6%B1%9F%E8%B7%AF%E9%95%BF%E9%A3%8E%E5%85%AC%E5%9B%AD%E5%BA%97%EF%BC%89" target="_blank" rel="noopener">
-        <span class="map-card-name">维也纳国际酒店（住宿）</span>
-        <span class="map-card-addr">普陀区怒江路257号</span>
-        <span class="map-card-go">高德地图导航 →</span>
-      </a>
-      <a class="map-card" href="https://uri.amap.com/search?keyword=%E5%8D%8E%E4%B8%9C%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6" target="_blank" rel="noopener">
-        <span class="map-card-name">华东师范大学普陀校区</span>
-        <span class="map-card-addr">中山北路3663号 · 教师发展学院302</span>
-        <span class="map-card-go">高德地图导航 →</span>
-      </a>
-      <a class="map-card" href="https://uri.amap.com/search?keyword=%E5%90%B4%E5%B1%B1%E4%B8%AD%E5%AD%A6" target="_blank" rel="noopener">
-        <span class="map-card-name">上海市建平中学（参访）</span>
-        <span class="map-card-addr">浦东新区崮山路517号</span>
+      <a class="map-card" href="https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%BB%BA%E5%B9%B3%E4%B8%AD%E5%AD%A6" target="_blank" rel="noopener">
+        <span class="map-card-name">上海市建平中学</span>
+        <span class="map-card-addr">浦东新区崮山路517号 · 12月2日参访</span>
         <span class="map-card-go">高德地图导航 →</span>
       </a>
       <a class="map-card" href="https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%E5%B8%82%E5%95%86%E8%B4%B8%E6%97%85%E6%B8%B8%E5%AD%A6%E6%A0%A1" target="_blank" rel="noopener">
-        <span class="map-card-name">上海市商贸旅游学校（参访）</span>
-        <span class="map-card-addr">黄浦区巨鹿路34号</span>
+        <span class="map-card-name">上海市商贸旅游学校</span>
+        <span class="map-card-addr">黄浦区巨鹿路34号 · 12月3日参访</span>
         <span class="map-card-go">高德地图导航 →</span>
       </a>
     </div>
@@ -1344,25 +1396,38 @@ function toast(msg){
   toastTimer=setTimeout(function(){el.classList.remove('show')},2200);
 }
 
-// ---- 复制地址 ----
-document.getElementById('copy-addr').addEventListener('click',function(){
-  var text='维也纳国际酒店（上海金沙江路长风公园店），上海市普陀区怒江路257号，前台电话021-62578888';
-  if(navigator.clipboard&&window.isSecureContext){
-    navigator.clipboard.writeText(text).then(function(){
-      toast('酒店地址已复制');
-    }).catch(function(){
-      fallbackCopy(text);
-    });
-  }else{
-    fallbackCopy(text);
-  }
+// ---- 复制按钮（通用：地图地标 + 酒店地址） ----
+document.querySelectorAll('.copy-btn').forEach(function(btn){
+  btn.addEventListener('click',function(e){
+    e.preventDefault();
+    var text=btn.getAttribute('data-copy')||'';
+    if(!text) return;
+    if(navigator.clipboard&&window.isSecureContext){
+      navigator.clipboard.writeText(text).then(function(){
+        showCopyFeedback(btn);
+      }).catch(function(){
+        doCopy(text,btn);
+      });
+    }else{
+      doCopy(text,btn);
+    }
+  });
 });
-function fallbackCopy(text){
+function doCopy(text,btn){
   var ta=document.createElement('textarea');
   ta.value=text;ta.style.cssText='position:fixed;left:0;top:0;opacity:0';
   document.body.appendChild(ta);ta.select();
-  try{document.execCommand('copy');toast('酒店地址已复制')}catch(e){}
+  try{document.execCommand('copy');showCopyFeedback(btn)}catch(e){}
   document.body.removeChild(ta);
+}
+function showCopyFeedback(btn){
+  if(btn.tagName==='BUTTON'){
+    var orig=btn.innerHTML;
+    btn.classList.add('copied');
+    btn.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:13px;height:13px;flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg> 已复制';
+    setTimeout(function(){btn.classList.remove('copied');btn.innerHTML=orig},1600);
+  }
+  toast('地址已复制，可粘贴到地图App中打开');
 }
 
 // ---- Tab切换（课程表） ----
